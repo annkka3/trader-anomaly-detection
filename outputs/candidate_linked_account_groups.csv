@@ -1,0 +1,181 @@
+artifact_type,artifact_key,accounts_in_group,countries_in_group,member_accounts,candidate_group_reason
+device,dev_fa244990db8b,4,4,"ACC000321, ACC003504, ACC004839, ACC005640",cross_country_device_cluster
+device,dev_514e4618d92d,4,4,"ACC002050, ACC004463, ACC004477, ACC008049",cross_country_device_cluster
+device,dev_4a075c07ba8d,4,4,"ACC000671, ACC002809, ACC005505, ACC007427",cross_country_device_cluster
+device,dev_2c2f261fa427,4,4,"ACC000923, ACC001503, ACC004682, ACC006992",cross_country_device_cluster
+device,dev_bf08184e4625,4,4,"ACC001533, ACC001958, ACC004956, ACC005389",cross_country_device_cluster
+device,dev_6c52e49db5ae,4,4,"ACC002755, ACC003886, ACC007047, ACC007733",cross_country_device_cluster
+device,dev_9884532890a0,4,4,"ACC001006, ACC003541, ACC005218, ACC005698",cross_country_device_cluster
+device,dev_fb4994be8bfb,4,4,"ACC001684, ACC001741, ACC008172, ACC008610",cross_country_device_cluster
+device,dev_321db0cb8c1e,4,4,"ACC003814, ACC004157, ACC004665, ACC008564",cross_country_device_cluster
+ip,ip_4cc3d014100a,4,4,"ACC001006, ACC003541, ACC005218, ACC005698",shared_artifact_cluster
+ip,ip_86d89ce6bee3,4,4,"ACC000671, ACC002809, ACC005505, ACC007427",shared_artifact_cluster
+ip,ip_4de9aea9f229,4,4,"ACC000321, ACC003504, ACC004839, ACC005640",shared_artifact_cluster
+ip,ip_22a0a0902443,4,4,"ACC002050, ACC004463, ACC004477, ACC008049",shared_artifact_cluster
+ip,ip_c5a3ad095be1,4,4,"ACC000923, ACC001503, ACC004682, ACC006992",shared_artifact_cluster
+ip,ip_be41882edf2a,4,4,"ACC001684, ACC001741, ACC008172, ACC008610",shared_artifact_cluster
+ip,ip_04a75d7f86a3,4,4,"ACC000923, ACC001503, ACC004682, ACC006992",shared_artifact_cluster
+ip,ip_405595780f2c,4,4,"ACC003814, ACC004157, ACC004665, ACC008564",shared_artifact_cluster
+ip,ip_750e02bd1c7c,4,4,"ACC002050, ACC004463, ACC004477, ACC008049",shared_artifact_cluster
+ip,ip_a5c31d605789,4,4,"ACC000671, ACC002809, ACC005505, ACC007427",shared_artifact_cluster
+ip,ip_91e4f3e4b3c7,4,4,"ACC003814, ACC004157, ACC004665, ACC008564",shared_artifact_cluster
+ip,ip_9a62eecbb1e2,4,4,"ACC000321, ACC003504, ACC004839, ACC005640",shared_artifact_cluster
+ip,ip_f06c1eecb008,4,4,"ACC001684, ACC001741, ACC008172, ACC008610",shared_artifact_cluster
+ip,ip_c3c0d9b41711,4,4,"ACC001533, ACC001958, ACC004956, ACC005389",shared_artifact_cluster
+ip,ip_a1201765dfdd,4,4,"ACC001006, ACC003541, ACC005218, ACC005698",shared_artifact_cluster
+ip,ip_bf4691838c9b,4,4,"ACC002755, ACC003886, ACC007047, ACC007733",shared_artifact_cluster
+ip,ip_cf3dface8361,4,4,"ACC002755, ACC003886, ACC007047, ACC007733",shared_artifact_cluster
+ip,ip_fa4926c90c3d,4,4,"ACC001533, ACC001958, ACC004956, ACC005389",shared_artifact_cluster
+device,dev_6a61aa3b8dd2,4,3,"ACC002038, ACC002291, ACC006218, ACC008098",cross_country_device_cluster
+device,dev_a8a012902169,4,3,"ACC000552, ACC002407, ACC003164, ACC003565",cross_country_device_cluster
+device,dev_3e7794dfa107,4,3,"ACC004142, ACC004214, ACC006654, ACC008659",cross_country_device_cluster
+device,dev_4a8949d2c704,4,3,"ACC000902, ACC002231, ACC005179, ACC008972",cross_country_device_cluster
+device,dev_252444927b16,4,3,"ACC001120, ACC005712, ACC006624, ACC008637",cross_country_device_cluster
+device,dev_0b53b0f81d85,4,3,"ACC001201, ACC001807, ACC005022, ACC005196",cross_country_device_cluster
+ip,ip_a0c215921568,4,3,"ACC001201, ACC001807, ACC005022, ACC005196",shared_artifact_cluster
+ip,ip_44b574c472cd,4,3,"ACC004142, ACC004214, ACC006654, ACC008659",shared_artifact_cluster
+ip,ip_aff786dbff30,4,3,"ACC002038, ACC002291, ACC006218, ACC008098",shared_artifact_cluster
+ip,ip_aeea81d80de4,4,3,"ACC001120, ACC005712, ACC006624, ACC008637",shared_artifact_cluster
+ip,ip_38c278103822,4,3,"ACC000552, ACC002407, ACC003164, ACC003565",shared_artifact_cluster
+ip,ip_930d0f272af8,4,3,"ACC000902, ACC002231, ACC005179, ACC008972",shared_artifact_cluster
+ip,ip_d2cd3a7c4d8d,4,3,"ACC000902, ACC002231, ACC005179, ACC008972",shared_artifact_cluster
+ip,ip_9950885ae21f,4,3,"ACC000552, ACC002407, ACC003164, ACC003565",shared_artifact_cluster
+ip,ip_c987c0534eb5,4,3,"ACC001201, ACC001807, ACC005022, ACC005196",shared_artifact_cluster
+ip,ip_88a895eee718,4,3,"ACC001120, ACC005712, ACC006624, ACC008637",shared_artifact_cluster
+ip,ip_aaa44bd8f0c6,4,3,"ACC004142, ACC004214, ACC006654, ACC008659",shared_artifact_cluster
+ip,ip_10a068ea6e7d,4,3,"ACC002038, ACC002291, ACC006218, ACC008098",shared_artifact_cluster
+device,dev_97960af85435,4,2,"ACC002723, ACC006915, ACC008675, ACC008781",cross_country_device_cluster
+ip,ip_50a9ee72fc1a,4,2,"ACC002723, ACC006915, ACC008675, ACC008781",shared_artifact_cluster
+ip,ip_cb33fb14d673,4,2,"ACC002723, ACC006915, ACC008675, ACC008781",shared_artifact_cluster
+device,dev_22e18a6574fb,3,3,"ACC003625, ACC004842, ACC008829",cross_country_device_cluster
+device,dev_b0a2d1175eb7,3,3,"ACC002759, ACC007352, ACC008625",cross_country_device_cluster
+device,dev_6e896b371e2d,3,3,"ACC000118, ACC005113, ACC009065",cross_country_device_cluster
+device,dev_b53d26144e26,3,3,"ACC001872, ACC004765, ACC006343",cross_country_device_cluster
+device,dev_b4b07d024e1a,3,3,"ACC002622, ACC007439, ACC008794",cross_country_device_cluster
+device,dev_821ce460c9f1,3,3,"ACC005182, ACC005578, ACC007324",cross_country_device_cluster
+device,dev_70c858104c62,3,3,"ACC000828, ACC003069, ACC008535",cross_country_device_cluster
+device,dev_895ec8af7231,3,3,"ACC001144, ACC006764, ACC007221",cross_country_device_cluster
+device,dev_0a2e03882c70,3,3,"ACC002715, ACC006656, ACC008121",cross_country_device_cluster
+device,dev_1c868681d605,3,3,"ACC007461, ACC007968, ACC008638",cross_country_device_cluster
+device,dev_73a8c1cb6d8f,3,3,"ACC008343, ACC008541, ACC008997",cross_country_device_cluster
+device,dev_0ed32b1f3326,3,3,"ACC000777, ACC000996, ACC002796",cross_country_device_cluster
+device,dev_7f796474a2f2,3,3,"ACC000193, ACC002912, ACC004748",cross_country_device_cluster
+device,dev_cfb506f1680f,3,3,"ACC000260, ACC005147, ACC005644",cross_country_device_cluster
+device,dev_a5a92d7150dd,3,3,"ACC002381, ACC002728, ACC005468",cross_country_device_cluster
+device,dev_7c9d011932d3,3,3,"ACC000028, ACC002933, ACC005545",cross_country_device_cluster
+device,dev_930cf7860e91,3,3,"ACC003592, ACC006603, ACC007627",cross_country_device_cluster
+device,dev_1806d7b254b0,3,3,"ACC004290, ACC006704, ACC006922",cross_country_device_cluster
+device,dev_e035bfd64b60,3,3,"ACC004132, ACC007166, ACC008529",cross_country_device_cluster
+device,dev_4c47d6c7aa09,3,3,"ACC002108, ACC002124, ACC007027",cross_country_device_cluster
+device,dev_48f0d99b223a,3,3,"ACC001131, ACC003092, ACC007342",cross_country_device_cluster
+ip,ip_145f13116279,3,3,"ACC004290, ACC006704, ACC006922",shared_artifact_cluster
+ip,ip_d5bac6d9ee3a,3,3,"ACC002622, ACC007439, ACC008794",shared_artifact_cluster
+ip,ip_ebfa29849674,3,3,"ACC003592, ACC006603, ACC007627",shared_artifact_cluster
+ip,ip_f63f4cfd41c5,3,3,"ACC001872, ACC004765, ACC006343",shared_artifact_cluster
+ip,ip_887bf4744709,3,3,"ACC001131, ACC003092, ACC007342",shared_artifact_cluster
+ip,ip_c33e08cedf24,3,3,"ACC000828, ACC003069, ACC008535",shared_artifact_cluster
+ip,ip_3b287dece0c3,3,3,"ACC007461, ACC007968, ACC008638",shared_artifact_cluster
+ip,ip_a3c1d9b800cb,3,3,"ACC003625, ACC004842, ACC008829",shared_artifact_cluster
+ip,ip_e0c37fe65aea,3,3,"ACC002381, ACC002728, ACC005468",shared_artifact_cluster
+ip,ip_195369fe6905,3,3,"ACC003592, ACC006603, ACC007627",shared_artifact_cluster
+ip,ip_7d84116fa74e,3,3,"ACC008343, ACC008541, ACC008997",shared_artifact_cluster
+ip,ip_1b8ce7f8f2c9,3,3,"ACC000828, ACC003069, ACC008535",shared_artifact_cluster
+ip,ip_06229cd6255d,3,3,"ACC000777, ACC000996, ACC002796",shared_artifact_cluster
+ip,ip_925f5825ef2f,3,3,"ACC002622, ACC007439, ACC008794",shared_artifact_cluster
+ip,ip_79c10ea53944,3,3,"ACC001144, ACC006764, ACC007221",shared_artifact_cluster
+ip,ip_41fd0905e304,3,3,"ACC001144, ACC006764, ACC007221",shared_artifact_cluster
+ip,ip_cc6c07e4d477,3,3,"ACC000028, ACC002933, ACC005545",shared_artifact_cluster
+ip,ip_3967e5cbbffc,3,3,"ACC002108, ACC002124, ACC007027",shared_artifact_cluster
+ip,ip_e5a091eb3b50,3,3,"ACC000028, ACC002933, ACC005545",shared_artifact_cluster
+ip,ip_8508ee050077,3,3,"ACC002381, ACC002728, ACC005468",shared_artifact_cluster
+ip,ip_699e22b5cd42,3,3,"ACC000118, ACC005113, ACC009065",shared_artifact_cluster
+ip,ip_2237d131f174,3,3,"ACC000193, ACC002912, ACC004748",shared_artifact_cluster
+ip,ip_110c47553d06,3,3,"ACC002715, ACC006656, ACC008121",shared_artifact_cluster
+ip,ip_6095d707eef6,3,3,"ACC002715, ACC006656, ACC008121",shared_artifact_cluster
+ip,ip_a0a5ec3d3de6,3,3,"ACC000193, ACC002912, ACC004748",shared_artifact_cluster
+ip,ip_29536f333116,3,3,"ACC000260, ACC005147, ACC005644",shared_artifact_cluster
+ip,ip_2cb3ac4fc3c3,3,3,"ACC001131, ACC003092, ACC007342",shared_artifact_cluster
+ip,ip_22c00b7f660d,3,3,"ACC007461, ACC007968, ACC008638",shared_artifact_cluster
+ip,ip_0e186a4deb4a,3,3,"ACC001872, ACC004765, ACC006343",shared_artifact_cluster
+ip,ip_e64d28c9613a,3,3,"ACC005182, ACC005578, ACC007324",shared_artifact_cluster
+ip,ip_52557f96223a,3,3,"ACC000118, ACC005113, ACC009065",shared_artifact_cluster
+ip,ip_db83bd9c810d,3,3,"ACC000777, ACC000996, ACC002796",shared_artifact_cluster
+ip,ip_b98b5e20add9,3,3,"ACC004132, ACC007166, ACC008529",shared_artifact_cluster
+ip,ip_3936ccf83120,3,3,"ACC000260, ACC005147, ACC005644",shared_artifact_cluster
+ip,ip_1269d09482f3,3,3,"ACC005182, ACC005578, ACC007324",shared_artifact_cluster
+ip,ip_abf3dcc0e394,3,3,"ACC008343, ACC008541, ACC008997",shared_artifact_cluster
+ip,ip_47cab25c9921,3,3,"ACC002108, ACC002124, ACC007027",shared_artifact_cluster
+ip,ip_be385944142e,3,3,"ACC003625, ACC004842, ACC008829",shared_artifact_cluster
+ip,ip_b846ba84e1ce,3,3,"ACC002759, ACC007352, ACC008625",shared_artifact_cluster
+ip,ip_68e25d04428e,3,3,"ACC004290, ACC006704, ACC006922",shared_artifact_cluster
+ip,ip_bb786d9b4b7f,3,3,"ACC004132, ACC007166, ACC008529",shared_artifact_cluster
+ip,ip_6d2ef13e38e6,3,3,"ACC002759, ACC007352, ACC008625",shared_artifact_cluster
+device,dev_02df8ab9a46a,3,2,"ACC003983, ACC004274, ACC008614",cross_country_device_cluster
+device,dev_25a95e236be4,3,2,"ACC000590, ACC002047, ACC005280",cross_country_device_cluster
+device,dev_c375667f39bf,3,2,"ACC004260, ACC005511, ACC006515",cross_country_device_cluster
+device,dev_8e1061daa450,3,2,"ACC000294, ACC000896, ACC005523",cross_country_device_cluster
+device,dev_2fd35f6893f3,3,2,"ACC003220, ACC007271, ACC009160",cross_country_device_cluster
+device,dev_e816f43559e6,3,2,"ACC000798, ACC001393, ACC005840",cross_country_device_cluster
+device,dev_f5804b321903,3,2,"ACC002001, ACC005745, ACC006337",cross_country_device_cluster
+device,dev_af4957f077db,3,2,"ACC004921, ACC006483, ACC007076",cross_country_device_cluster
+device,dev_39d5880080c2,3,2,"ACC000530, ACC001579, ACC007707",cross_country_device_cluster
+device,dev_e56e76a33228,3,2,"ACC001337, ACC003927, ACC006324",cross_country_device_cluster
+ip,ip_a709bcfa7350,3,2,"ACC001337, ACC003927, ACC006324",shared_artifact_cluster
+ip,ip_2a92e1d62cb4,3,2,"ACC000798, ACC001393, ACC005840",shared_artifact_cluster
+ip,ip_d8f336aa348d,3,2,"ACC000590, ACC002047, ACC005280",shared_artifact_cluster
+ip,ip_7547004b0466,3,2,"ACC003220, ACC007271, ACC009160",shared_artifact_cluster
+ip,ip_635c52610335,3,2,"ACC000294, ACC000896, ACC005523",shared_artifact_cluster
+ip,ip_dccc43cb84e2,3,2,"ACC000530, ACC001579, ACC007707",shared_artifact_cluster
+ip,ip_e6c4da138c99,3,2,"ACC003983, ACC004274, ACC008614",shared_artifact_cluster
+ip,ip_f3ef941d5b24,3,2,"ACC000530, ACC001579, ACC007707",shared_artifact_cluster
+ip,ip_e09a7727e149,3,2,"ACC004260, ACC005511, ACC006515",shared_artifact_cluster
+ip,ip_82ffefb0a91e,3,2,"ACC004260, ACC005511, ACC006515",shared_artifact_cluster
+ip,ip_e8bf580182dd,3,2,"ACC004921, ACC006483, ACC007076",shared_artifact_cluster
+ip,ip_f16210beee3f,3,2,"ACC000590, ACC002047, ACC005280",shared_artifact_cluster
+ip,ip_7605cabf9e09,3,2,"ACC003220, ACC007271, ACC009160",shared_artifact_cluster
+ip,ip_8c3b0563a994,3,2,"ACC002001, ACC005745, ACC006337",shared_artifact_cluster
+ip,ip_9dab51cb7a8e,3,2,"ACC004921, ACC006483, ACC007076",shared_artifact_cluster
+ip,ip_716b735c587f,3,2,"ACC001337, ACC003927, ACC006324",shared_artifact_cluster
+ip,ip_961b12033d9f,3,2,"ACC000294, ACC000896, ACC005523",shared_artifact_cluster
+ip,ip_92ab4aab5e4d,3,2,"ACC002001, ACC005745, ACC006337",shared_artifact_cluster
+ip,ip_94df65add807,3,2,"ACC003983, ACC004274, ACC008614",shared_artifact_cluster
+ip,ip_7508fc449832,3,2,"ACC000798, ACC001393, ACC005840",shared_artifact_cluster
+device,dev_073c1a71bd01,3,1,"ACC000148, ACC006760, ACC007588",shared_artifact_cluster
+device,dev_d8662e789bca,3,1,"ACC000241, ACC004308, ACC008680",shared_artifact_cluster
+device,dev_18cac2ee839f,3,1,"ACC000814, ACC006655, ACC006726",shared_artifact_cluster
+device,dev_0e6296012de5,3,1,"ACC000573, ACC004601, ACC006548",shared_artifact_cluster
+device,dev_59ac9e1d98f5,3,1,"ACC003295, ACC003696, ACC006812",shared_artifact_cluster
+device,dev_85d2f02a209e,3,1,"ACC000342, ACC002378, ACC004583",shared_artifact_cluster
+device,dev_e101f9fcf1a3,3,1,"ACC000893, ACC002660, ACC005372",shared_artifact_cluster
+device,dev_2f5d3b090cc8,3,1,"ACC003611, ACC004957, ACC007216",shared_artifact_cluster
+device,dev_e79b00f354e0,3,1,"ACC004255, ACC007067, ACC008889",shared_artifact_cluster
+ip,ip_601efdf6676e,3,1,"ACC000190, ACC002179, ACC006387",shared_artifact_cluster
+ip,ip_440691dd4841,3,1,"ACC006492, ACC007756, ACC008930",shared_artifact_cluster
+ip,ip_9422d38bd05a,3,1,"ACC000745, ACC007151, ACC008119",shared_artifact_cluster
+ip,ip_aeadbc6634fc,3,1,"ACC003295, ACC003696, ACC006812",shared_artifact_cluster
+ip,ip_d8fb3cc8630c,3,1,"ACC003121, ACC004381, ACC004516",shared_artifact_cluster
+ip,ip_d9d3685170bc,3,1,"ACC000787, ACC004876, ACC007057",shared_artifact_cluster
+ip,ip_af61fc5a0579,3,1,"ACC004812, ACC006205, ACC007423",shared_artifact_cluster
+ip,ip_bc3b5fee3cdc,3,1,"ACC000177, ACC003740, ACC004572",shared_artifact_cluster
+ip,ip_cde87a312cd9,3,1,"ACC001402, ACC003729, ACC006855",shared_artifact_cluster
+ip,ip_b5c464f556ec,3,1,"ACC003295, ACC003696, ACC006812",shared_artifact_cluster
+ip,ip_be922d4d736b,3,1,"ACC003549, ACC003734, ACC005388",shared_artifact_cluster
+ip,ip_bba63186f274,3,1,"ACC002326, ACC004695, ACC008040",shared_artifact_cluster
+ip,ip_d611409e71f2,3,1,"ACC000375, ACC000863, ACC001354",shared_artifact_cluster
+ip,ip_3a4fecd6bc24,3,1,"ACC001014, ACC006138, ACC009159",shared_artifact_cluster
+device,dev_680f152367ec,2,2,"ACC006710, ACC008629",cross_country_device_cluster
+device,dev_9650c1f8d5ee,2,2,"ACC002397, ACC003308",cross_country_device_cluster
+device,dev_0d6cd034e0e1,2,1,"ACC007420, ACC008237",shared_artifact_cluster
+device,dev_c25dff6fa4ec,2,1,"ACC001263, ACC007544",shared_artifact_cluster
+device,dev_e99c858efc02,2,1,"ACC001053, ACC003691",shared_artifact_cluster
+device,dev_bd58782c443f,2,1,"ACC002540, ACC005029",shared_artifact_cluster
+device,dev_419febf03f75,2,1,"ACC001255, ACC002928",shared_artifact_cluster
+device,dev_6632aba90f70,2,1,"ACC005986, ACC008853",shared_artifact_cluster
+device,dev_d71c08f27bb8,2,1,"ACC000319, ACC001750",shared_artifact_cluster
+device,dev_ec31c1b705fd,2,1,"ACC001708, ACC006309",shared_artifact_cluster
+device,dev_e600c357566a,2,1,"ACC001554, ACC002416",shared_artifact_cluster
+device,dev_07cb96194037,2,1,"ACC000486, ACC004228",shared_artifact_cluster
+device,dev_f6d52936b3a0,2,1,"ACC001722, ACC002735",shared_artifact_cluster
+device,dev_99be64f6de1f,2,1,"ACC000339, ACC001054",shared_artifact_cluster
+device,dev_dfb1481ce1ee,2,1,"ACC007729, ACC009171",shared_artifact_cluster
+device,dev_585550d98c10,2,1,"ACC004826, ACC006705",shared_artifact_cluster

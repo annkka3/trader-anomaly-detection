@@ -1,0 +1,135 @@
+account_id,country,acquisition_channel,violation_count,distinct_violation_types,challenge_count,failed_or_breached_challenges,purchases_after_first_violation,first_violation_time,last_violation_time
+ACC002049,Mexico,affiliates,17,5,5,5,4,2025-04-16,2025-07-12
+ACC008496,India,paid_social,17,5,5,5,4,2025-12-24,2026-06-07
+ACC002040,Germany,direct,16,4,5,5,4,2025-03-25,2025-07-27
+ACC003358,India,direct,16,4,5,5,4,2025-05-17,2025-11-12
+ACC004251,United Kingdom,affiliates,16,5,5,5,4,2025-06-18,2025-09-30
+ACC004813,Brazil,influencers,16,5,5,3,4,2025-07-13,2026-03-16
+ACC004253,South Africa,organic,15,6,5,5,4,2025-06-25,2025-11-14
+ACC006083,Brazil,organic,15,5,5,3,4,2025-09-18,2026-06-10
+ACC003327,Mexico,affiliates,14,5,5,4,4,2025-06-02,2025-11-19
+ACC002492,India,organic,13,5,5,4,4,2025-04-11,2025-11-08
+ACC005424,United States,affiliates,12,5,5,4,4,2025-09-15,2026-01-30
+ACC006535,United States,paid_social,14,4,4,4,3,2025-10-16,2026-02-18
+ACC007952,Poland,community,14,4,4,3,3,2025-11-22,2026-05-16
+ACC008813,Turkey,community,13,5,4,4,3,2026-01-21,2026-07-24
+ACC002821,South Africa,community,11,3,4,4,3,2025-04-28,2025-07-06
+ACC007611,United States,influencers,11,4,4,4,3,2025-11-21,2026-02-18
+ACC008003,United States,community,11,4,4,2,3,2025-12-24,2026-06-27
+ACC004858,Brazil,direct,10,5,4,4,3,2025-08-01,2025-10-29
+ACC005455,United Kingdom,affiliates,11,5,3,3,2,2025-08-13,2025-12-28
+ACC006229,Poland,direct,11,5,3,3,2,2025-09-10,2025-11-14
+ACC000235,Spain,paid_social,11,5,3,3,2,2025-02-03,2025-04-25
+ACC006995,India,affiliates,11,3,3,2,2,2025-10-22,2026-01-31
+ACC000910,Turkey,paid_social,9,5,3,3,2,2025-03-12,2025-06-01
+ACC008158,United States,affiliates,9,5,3,3,2,2025-12-10,2026-03-15
+ACC001153,United Arab Emirates,organic,9,5,3,3,2,2025-02-22,2025-04-20
+ACC009013,Spain,organic,9,5,3,2,2,2026-01-07,2026-04-16
+ACC002172,Mexico,community,8,4,3,3,2,2025-04-19,2025-06-23
+ACC001643,Turkey,organic,8,6,3,2,2,2025-03-20,2025-06-05
+ACC000121,Poland,influencers,3,2,3,3,2,2025-01-25,2025-03-13
+ACC000255,Canada,community,3,2,3,3,2,2025-02-01,2025-04-15
+ACC008346,United Kingdom,organic,3,2,3,3,2,2025-12-20,2026-02-27
+ACC000161,United States,community,2,2,3,3,2,2025-02-02,2025-04-11
+ACC000180,Canada,paid_social,2,2,3,3,2,2025-01-13,2025-03-14
+ACC000269,United States,organic,2,2,3,3,2,2025-02-04,2025-02-16
+ACC000364,United States,organic,2,2,3,3,2,2025-02-07,2025-06-09
+ACC000594,United States,affiliates,2,2,3,3,2,2025-02-25,2025-03-29
+ACC001599,Mexico,organic,2,1,3,3,2,2025-03-31,2025-05-19
+ACC001688,India,direct,2,2,3,3,2,2025-04-04,2025-05-17
+ACC003626,Brazil,community,2,2,3,3,2,2025-06-19,2025-08-23
+ACC003820,United States,organic,2,2,3,3,2,2025-06-10,2025-06-20
+ACC004756,India,affiliates,2,2,3,3,2,2025-08-05,2025-10-13
+ACC005877,Philippines,organic,2,1,3,3,2,2025-08-29,2025-12-28
+ACC005683,India,organic,2,2,3,3,2,2025-09-22,2025-10-23
+ACC007028,United States,community,2,2,3,3,2,2025-11-06,2025-11-29
+ACC007234,Canada,affiliates,2,2,3,3,2,2025-11-03,2025-12-03
+ACC007586,United Kingdom,community,2,2,3,3,2,2025-11-27,2026-01-04
+ACC007837,Spain,affiliates,2,2,3,3,2,2026-01-04,2026-03-07
+ACC007995,United States,community,2,2,3,3,2,2025-12-06,2026-01-27
+ACC003105,United States,direct,2,2,3,3,2,2025-06-06,2025-07-07
+ACC003241,United States,community,2,2,3,3,2,2025-05-21,2025-06-07
+ACC008306,Spain,organic,2,1,3,3,2,2025-12-12,2026-01-27
+ACC007228,India,affiliates,2,2,3,3,2,2025-11-09,2025-12-10
+ACC000481,Nigeria,community,2,2,3,2,2,2025-02-19,2025-03-06
+ACC000546,Nigeria,organic,2,2,3,2,2,2025-03-10,2025-03-18
+ACC001700,Philippines,affiliates,2,2,3,2,2,2025-04-15,2025-05-11
+ACC002965,Germany,community,2,2,3,2,2,2025-05-25,2025-06-18
+ACC006239,South Africa,affiliates,2,1,3,2,2,2025-09-24,2025-10-26
+ACC006916,Brazil,organic,2,2,3,2,2,2025-10-29,2026-02-02
+ACC008385,India,organic,2,2,3,2,2,2026-01-03,2026-03-27
+ACC008705,United Kingdom,paid_social,2,2,3,2,2,2026-01-07,2026-05-03
+ACC007062,Poland,organic,2,1,3,2,2,2025-11-17,2025-12-12
+ACC008876,United Kingdom,affiliates,2,2,3,2,2,2025-12-28,2026-02-04
+ACC007208,Mexico,paid_social,2,1,3,2,2,2025-10-27,2026-02-04
+ACC008237,United Kingdom,organic,2,2,3,2,2,2025-06-28,2025-09-26
+ACC008675,United Kingdom,direct,4,3,2,2,1,2025-04-02,2025-05-16
+ACC003220,United States,direct,4,3,2,1,1,2025-10-23,2026-01-14
+ACC001131,Turkey,paid_social,4,4,2,0,1,2025-04-19,2025-06-20
+ACC008343,Brazil,organic,4,3,2,0,1,2025-09-04,2025-11-11
+ACC007027,Poland,affiliates,3,3,2,2,1,2025-10-16,2025-12-14
+ACC006343,Brazil,influencers,3,2,2,1,1,2025-11-06,2026-02-06
+ACC008781,Brazil,influencers,3,3,2,1,1,2025-04-08,2025-06-01
+ACC000923,Poland,community,3,3,2,1,1,2025-03-19,2025-04-27
+ACC000484,United Kingdom,paid_social,2,2,3,3,1,2025-03-16,2025-04-19
+ACC001426,India,community,2,2,3,3,1,2025-04-18,2025-05-22
+ACC003556,Germany,organic,2,1,3,3,1,2025-06-27,2025-07-17
+ACC003978,Poland,organic,2,2,3,3,1,2025-09-08,2025-10-27
+ACC003224,Brazil,affiliates,2,1,3,3,1,2025-06-28,2025-07-20
+ACC003134,United Kingdom,affiliates,2,1,3,3,1,2025-07-06,2025-08-02
+ACC008054,Mexico,organic,2,2,3,3,1,2026-01-25,2026-03-04
+ACC000258,Mexico,paid_social,2,2,2,2,1,2025-02-05,2025-03-01
+ACC000273,India,paid_social,2,2,2,2,1,2025-02-16,2025-04-07
+ACC000440,India,affiliates,2,1,2,2,1,2025-02-11,2025-03-22
+ACC000634,Spain,influencers,2,2,3,2,1,2025-04-23,2025-05-08
+ACC001535,Turkey,affiliates,2,2,2,2,1,2025-03-17,2025-04-09
+ACC001545,United States,affiliates,2,2,2,2,1,2025-03-30,2025-04-14
+ACC001938,Spain,paid_social,2,2,3,2,1,2025-06-29,2025-07-23
+ACC002188,Poland,organic,2,1,2,2,1,2025-04-22,2025-06-11
+ACC002309,United States,affiliates,2,2,2,2,1,2025-04-11,2025-04-24
+ACC002325,Nigeria,influencers,2,2,2,2,1,2025-05-01,2025-05-07
+ACC002668,Germany,affiliates,2,2,2,2,1,2025-04-25,2025-05-18
+ACC002710,United Kingdom,community,2,1,3,2,1,2025-08-24,2025-09-23
+ACC003021,United Kingdom,paid_social,2,2,2,2,1,2025-05-22,2025-06-18
+ACC003700,India,paid_social,2,2,2,2,1,2025-05-27,2025-06-17
+ACC003707,United Arab Emirates,community,2,2,3,2,1,2025-08-13,2025-09-14
+ACC003825,Poland,organic,2,2,2,2,1,2025-06-20,2025-07-21
+ACC003282,United States,influencers,2,1,2,2,1,2025-06-13,2025-07-06
+ACC004112,Nigeria,paid_social,2,1,2,2,1,2025-06-14,2025-07-12
+ACC004669,Philippines,organic,2,1,2,2,1,2025-07-19,2025-08-20
+ACC004917,Brazil,organic,2,2,2,2,1,2025-08-04,2025-09-30
+ACC005451,Brazil,organic,2,2,2,2,1,2025-08-20,2025-10-12
+ACC005582,Spain,paid_social,2,1,2,2,1,2025-09-16,2025-10-17
+ACC005926,United States,affiliates,2,2,3,2,1,2025-11-16,2025-12-24
+ACC006002,Brazil,paid_social,2,2,2,2,1,2025-10-04,2025-10-31
+ACC006905,South Africa,organic,2,2,3,2,1,2025-07-22,2025-09-14
+ACC007683,India,community,2,1,2,2,1,2025-12-14,2026-01-02
+ACC007729,Germany,organic,2,2,2,2,1,2025-04-27,2025-06-05
+ACC007843,Canada,influencers,2,2,2,2,1,2025-11-21,2026-02-15
+ACC007972,Spain,organic,2,2,3,2,1,2026-01-17,2026-02-16
+ACC008057,India,paid_social,2,2,2,2,1,2025-12-12,2025-12-24
+ACC007896,United States,organic,2,2,2,2,1,2025-12-28,2026-01-24
+ACC008304,Spain,community,2,1,3,2,1,2026-02-12,2026-05-12
+ACC009194,South Africa,paid_social,2,2,2,2,1,2026-01-05,2026-02-12
+ACC001640,Canada,paid_social,2,2,2,2,1,2025-04-09,2025-04-21
+ACC003666,Brazil,community,2,1,2,2,1,2025-06-23,2025-08-04
+ACC004044,Spain,community,2,2,3,2,1,2025-08-20,2025-09-03
+ACC003599,Nigeria,community,2,2,2,2,1,2025-08-07,2025-08-25
+ACC005624,Nigeria,paid_social,2,2,3,2,1,2025-11-21,2025-12-24
+ACC008753,Brazil,paid_social,2,2,3,2,1,2026-03-25,2026-05-24
+ACC001579,Germany,affiliates,2,2,2,2,1,2025-06-05,2025-07-13
+ACC008601,Germany,organic,2,2,2,2,1,2025-12-30,2026-01-24
+ACC000317,Brazil,influencers,2,2,2,2,1,2025-01-20,2025-02-04
+ACC000055,United Arab Emirates,influencers,2,2,2,2,1,2025-01-27,2025-02-16
+ACC001393,India,direct,2,2,2,1,1,2025-02-28,2025-03-03
+ACC001472,Canada,organic,2,2,2,1,1,2025-08-06,2025-10-03
+ACC008625,Canada,influencers,2,1,2,1,1,2025-10-17,2025-11-04
+ACC000118,Canada,paid_social,2,2,2,0,1,2025-11-19,2025-11-30
+ACC004956,India,affiliates,2,2,2,0,1,2025-04-04,2025-04-07
+ACC009065,United States,community,2,2,2,0,1,2025-11-29,2025-12-01
+ACC002407,South Africa,paid_social,2,2,2,2,0,2025-04-02,2025-05-07
+ACC001958,Nigeria,influencers,2,2,1,1,0,2025-03-21,2025-03-30
+ACC008098,Germany,organic,2,2,1,1,0,2025-02-11,2025-02-13
+ACC000552,United States,affiliates,2,2,1,0,0,2025-03-07,2025-03-10
+ACC005196,India,community,2,2,1,0,0,2025-08-13,2025-08-18
+ACC006915,United Kingdom,affiliates,2,2,1,0,0,2025-04-10,2025-04-22

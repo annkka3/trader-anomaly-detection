@@ -1,0 +1,484 @@
+account_id_a,account_id_b,shared_device_hash,shared_ip_hash,shared_device_observations,shared_ip_observations,country_a,country_b,acquisition_channel_a,acquisition_channel_b,cross_country_flag
+ACC005179,ACC008972,dev_4a8949d2c704,ip_d2cd3a7c4d8d,576,204,India,Mexico,paid_social,affiliates,1
+ACC002231,ACC008972,dev_4a8949d2c704,ip_d2cd3a7c4d8d,576,187,Canada,Mexico,influencers,affiliates,1
+ACC001741,ACC008610,dev_fb4994be8bfb,ip_be41882edf2a,576,169,South Africa,India,organic,organic,1
+ACC002231,ACC005179,dev_4a8949d2c704,ip_930d0f272af8,576,156,Canada,India,influencers,paid_social,1
+ACC002231,ACC005179,dev_4a8949d2c704,ip_d2cd3a7c4d8d,576,132,Canada,India,influencers,paid_social,1
+ACC001741,ACC008610,dev_fb4994be8bfb,ip_f06c1eecb008,576,121,South Africa,India,organic,organic,1
+ACC002231,ACC008972,dev_4a8949d2c704,ip_930d0f272af8,576,91,Canada,Mexico,influencers,affiliates,1
+ACC005179,ACC008972,dev_4a8949d2c704,ip_930d0f272af8,576,84,India,Mexico,paid_social,affiliates,1
+ACC006915,ACC008781,dev_97960af85435,ip_50a9ee72fc1a,552,144,United Kingdom,Brazil,affiliates,influencers,1
+ACC006915,ACC008781,dev_97960af85435,ip_cb33fb14d673,552,112,United Kingdom,Brazil,affiliates,influencers,1
+ACC007461,ACC007968,dev_1c868681d605,ip_3b287dece0c3,529,144,Canada,South Africa,affiliates,affiliates,1
+ACC007461,ACC007968,dev_1c868681d605,ip_22c00b7f660d,529,121,Canada,South Africa,affiliates,affiliates,1
+ACC002759,ACC008625,dev_b0a2d1175eb7,ip_b846ba84e1ce,528,150,Spain,Canada,organic,influencers,1
+ACC002759,ACC008625,dev_b0a2d1175eb7,ip_6d2ef13e38e6,528,108,Spain,Canada,organic,influencers,1
+ACC001533,ACC001958,dev_bf08184e4625,ip_c3c0d9b41711,506,132,Germany,Nigeria,organic,influencers,1
+ACC001533,ACC001958,dev_bf08184e4625,ip_fa4926c90c3d,506,121,Germany,Nigeria,organic,influencers,1
+ACC000923,ACC006992,dev_2c2f261fa427,ip_c5a3ad095be1,504,182,Poland,Brazil,community,direct,1
+ACC001131,ACC007342,dev_48f0d99b223a,ip_2cb3ac4fc3c3,504,168,Turkey,Philippines,paid_social,paid_social,1
+ACC005712,ACC008637,dev_252444927b16,ip_aeea81d80de4,504,156,Brazil,United Arab Emirates,paid_social,influencers,1
+ACC002381,ACC005468,dev_a5a92d7150dd,ip_8508ee050077,504,132,Poland,United Arab Emirates,community,community,1
+ACC003625,ACC004842,dev_22e18a6574fb,ip_be385944142e,504,120,Germany,Nigeria,influencers,influencers,1
+ACC002381,ACC005468,dev_a5a92d7150dd,ip_e0c37fe65aea,504,117,Poland,United Arab Emirates,community,community,1
+ACC003625,ACC004842,dev_22e18a6574fb,ip_a3c1d9b800cb,504,96,Germany,Nigeria,influencers,influencers,1
+ACC005712,ACC008637,dev_252444927b16,ip_88a895eee718,504,96,Brazil,United Arab Emirates,paid_social,influencers,1
+ACC001131,ACC007342,dev_48f0d99b223a,ip_887bf4744709,504,84,Turkey,Philippines,paid_social,paid_social,1
+ACC000923,ACC006992,dev_2c2f261fa427,ip_04a75d7f86a3,504,77,Poland,Brazil,community,direct,1
+ACC003983,ACC008614,dev_02df8ab9a46a,ip_e6c4da138c99,484,132,Germany,United States,organic,affiliates,1
+ACC006654,ACC008659,dev_3e7794dfa107,ip_aaa44bd8f0c6,484,130,Nigeria,Nigeria,paid_social,community,0
+ACC002407,ACC003164,dev_a8a012902169,ip_38c278103822,484,120,South Africa,Brazil,paid_social,community,1
+ACC002407,ACC003164,dev_a8a012902169,ip_9950885ae21f,484,120,South Africa,Brazil,paid_social,community,1
+ACC003983,ACC008614,dev_02df8ab9a46a,ip_94df65add807,484,110,Germany,United States,organic,affiliates,1
+ACC006654,ACC008659,dev_3e7794dfa107,ip_44b574c472cd,484,108,Nigeria,Nigeria,paid_social,community,0
+ACC003541,ACC005218,dev_9884532890a0,ip_4cc3d014100a,483,126,Nigeria,South Africa,organic,community,1
+ACC003541,ACC005218,dev_9884532890a0,ip_a1201765dfdd,483,108,Nigeria,South Africa,organic,community,1
+ACC001131,ACC003092,dev_48f0d99b223a,ip_887bf4744709,480,156,Turkey,Canada,paid_social,community,1
+ACC002001,ACC006337,dev_f5804b321903,ip_92ab4aab5e4d,480,112,Philippines,India,affiliates,paid_social,1
+ACC002001,ACC006337,dev_f5804b321903,ip_8c3b0563a994,480,104,Philippines,India,affiliates,paid_social,1
+ACC001131,ACC003092,dev_48f0d99b223a,ip_2cb3ac4fc3c3,480,84,Turkey,Canada,paid_social,community,1
+ACC000193,ACC002912,dev_7f796474a2f2,ip_a0a5ec3d3de6,462,182,Canada,United States,paid_social,affiliates,1
+ACC005182,ACC005578,dev_821ce460c9f1,ip_1269d09482f3,462,154,United Arab Emirates,Nigeria,affiliates,organic,1
+ACC004142,ACC006654,dev_3e7794dfa107,ip_aaa44bd8f0c6,462,143,Turkey,Nigeria,direct,paid_social,1
+ACC004142,ACC008659,dev_3e7794dfa107,ip_44b574c472cd,462,120,Turkey,Nigeria,direct,community,1
+ACC004142,ACC008659,dev_3e7794dfa107,ip_aaa44bd8f0c6,462,110,Turkey,Nigeria,direct,community,1
+ACC004142,ACC006654,dev_3e7794dfa107,ip_44b574c472cd,462,90,Turkey,Nigeria,direct,paid_social,1
+ACC005182,ACC005578,dev_821ce460c9f1,ip_e64d28c9613a,462,80,United Arab Emirates,Nigeria,affiliates,organic,1
+ACC000193,ACC002912,dev_7f796474a2f2,ip_2237d131f174,462,63,Canada,United States,paid_social,affiliates,1
+ACC000118,ACC005113,dev_6e896b371e2d,ip_52557f96223a,460,182,Canada,India,paid_social,community,1
+ACC001006,ACC003541,dev_9884532890a0,ip_4cc3d014100a,460,154,Germany,Nigeria,organic,organic,1
+ACC007461,ACC008638,dev_1c868681d605,ip_3b287dece0c3,460,132,Canada,Spain,affiliates,direct,1
+ACC007968,ACC008638,dev_1c868681d605,ip_3b287dece0c3,460,132,South Africa,Spain,affiliates,direct,1
+ACC007968,ACC008638,dev_1c868681d605,ip_22c00b7f660d,460,99,South Africa,Spain,affiliates,direct,1
+ACC007461,ACC008638,dev_1c868681d605,ip_22c00b7f660d,460,99,Canada,Spain,affiliates,direct,1
+ACC001006,ACC003541,dev_9884532890a0,ip_a1201765dfdd,460,81,Germany,Nigeria,organic,organic,1
+ACC000118,ACC005113,dev_6e896b371e2d,ip_699e22b5cd42,460,63,Canada,India,paid_social,community,1
+ACC002381,ACC002728,dev_a5a92d7150dd,ip_e0c37fe65aea,456,143,Poland,United Kingdom,community,community,1
+ACC000923,ACC001503,dev_2c2f261fa427,ip_c5a3ad095be1,456,117,Poland,United Kingdom,community,affiliates,1
+ACC005745,ACC006337,dev_f5804b321903,ip_92ab4aab5e4d,456,112,India,India,affiliates,paid_social,0
+ACC000923,ACC001503,dev_2c2f261fa427,ip_04a75d7f86a3,456,110,Poland,United Kingdom,community,affiliates,1
+ACC005745,ACC006337,dev_f5804b321903,ip_8c3b0563a994,456,96,India,India,affiliates,paid_social,0
+ACC002381,ACC002728,dev_a5a92d7150dd,ip_8508ee050077,456,88,Poland,United Kingdom,community,community,1
+ACC003814,ACC004157,dev_321db0cb8c1e,ip_405595780f2c,441,208,India,Philippines,paid_social,paid_social,1
+ACC002755,ACC003886,dev_6c52e49db5ae,ip_cf3dface8361,441,165,Poland,United Kingdom,paid_social,community,1
+ACC003886,ACC007047,dev_6c52e49db5ae,ip_cf3dface8361,441,150,United Kingdom,Canada,community,organic,1
+ACC002755,ACC007047,dev_6c52e49db5ae,ip_bf4691838c9b,441,110,Poland,Canada,paid_social,organic,1
+ACC002755,ACC007047,dev_6c52e49db5ae,ip_cf3dface8361,441,110,Poland,Canada,paid_social,organic,1
+ACC003886,ACC007047,dev_6c52e49db5ae,ip_bf4691838c9b,441,66,United Kingdom,Canada,community,organic,1
+ACC002755,ACC003886,dev_6c52e49db5ae,ip_bf4691838c9b,441,60,Poland,United Kingdom,paid_social,community,1
+ACC003814,ACC004157,dev_321db0cb8c1e,ip_91e4f3e4b3c7,441,40,India,Philippines,paid_social,paid_social,1
+ACC002759,ACC007352,dev_b0a2d1175eb7,ip_b846ba84e1ce,432,195,Spain,Philippines,organic,paid_social,1
+ACC002124,ACC007027,dev_4c47d6c7aa09,ip_47cab25c9921,432,195,Mexico,Poland,affiliates,affiliates,1
+ACC001120,ACC008637,dev_252444927b16,ip_aeea81d80de4,432,120,Turkey,United Arab Emirates,affiliates,influencers,1
+ACC006624,ACC008637,dev_252444927b16,ip_aeea81d80de4,432,108,United Arab Emirates,United Arab Emirates,organic,influencers,0
+ACC006624,ACC008637,dev_252444927b16,ip_88a895eee718,432,108,United Arab Emirates,United Arab Emirates,organic,influencers,0
+ACC001120,ACC008637,dev_252444927b16,ip_88a895eee718,432,96,Turkey,United Arab Emirates,affiliates,influencers,1
+ACC002124,ACC007027,dev_4c47d6c7aa09,ip_3967e5cbbffc,432,45,Mexico,Poland,affiliates,affiliates,1
+ACC002759,ACC007352,dev_b0a2d1175eb7,ip_6d2ef13e38e6,432,45,Spain,Philippines,organic,paid_social,1
+ACC001006,ACC005218,dev_9884532890a0,ip_a1201765dfdd,420,108,Germany,South Africa,organic,community,1
+ACC001006,ACC005218,dev_9884532890a0,ip_4cc3d014100a,420,99,Germany,South Africa,organic,community,1
+ACC003092,ACC007342,dev_48f0d99b223a,ip_2cb3ac4fc3c3,420,98,Canada,Philippines,community,paid_social,1
+ACC003092,ACC007342,dev_48f0d99b223a,ip_887bf4744709,420,91,Canada,Philippines,community,paid_social,1
+ACC000193,ACC004748,dev_7f796474a2f2,ip_2237d131f174,418,108,Canada,India,paid_social,affiliates,1
+ACC000193,ACC004748,dev_7f796474a2f2,ip_a0a5ec3d3de6,418,91,Canada,India,paid_social,affiliates,1
+ACC001684,ACC008610,dev_fb4994be8bfb,ip_f06c1eecb008,408,121,United Arab Emirates,India,influencers,organic,1
+ACC000798,ACC001393,dev_e816f43559e6,ip_7508fc449832,408,121,United States,India,organic,direct,1
+ACC001684,ACC001741,dev_fb4994be8bfb,ip_f06c1eecb008,408,121,United Arab Emirates,South Africa,influencers,organic,1
+ACC002809,ACC007427,dev_4a075c07ba8d,ip_86d89ce6bee3,408,117,Poland,Mexico,paid_social,organic,1
+ACC002809,ACC007427,dev_4a075c07ba8d,ip_a5c31d605789,408,88,Poland,Mexico,paid_social,organic,1
+ACC001684,ACC008610,dev_fb4994be8bfb,ip_be41882edf2a,408,78,United Arab Emirates,India,influencers,organic,1
+ACC000798,ACC001393,dev_e816f43559e6,ip_2a92e1d62cb4,408,78,United States,India,organic,direct,1
+ACC001684,ACC001741,dev_fb4994be8bfb,ip_be41882edf2a,408,78,United Arab Emirates,South Africa,influencers,organic,1
+ACC006710,ACC008629,dev_680f152367ec,ip_aa8fcb7d8fbb,400,100,United States,United Arab Emirates,direct,paid_social,1
+ACC006710,ACC008629,dev_680f152367ec,ip_3e1694721ec7,400,100,United States,United Arab Emirates,direct,paid_social,1
+ACC003814,ACC004665,dev_321db0cb8c1e,ip_405595780f2c,399,144,India,Nigeria,paid_social,organic,1
+ACC001503,ACC006992,dev_2c2f261fa427,ip_c5a3ad095be1,399,126,United Kingdom,Brazil,affiliates,direct,1
+ACC004463,ACC004477,dev_514e4618d92d,ip_750e02bd1c7c,399,120,India,Nigeria,paid_social,community,1
+ACC000996,ACC002796,dev_0ed32b1f3326,ip_06229cd6255d,399,120,Canada,United States,organic,direct,1
+ACC000777,ACC002796,dev_0ed32b1f3326,ip_06229cd6255d,399,120,Poland,United States,paid_social,direct,1
+ACC004157,ACC004665,dev_321db0cb8c1e,ip_405595780f2c,399,117,Philippines,Nigeria,paid_social,organic,1
+ACC002728,ACC005468,dev_a5a92d7150dd,ip_e0c37fe65aea,399,99,United Kingdom,United Arab Emirates,community,community,1
+ACC002912,ACC004748,dev_7f796474a2f2,ip_a0a5ec3d3de6,399,98,United States,India,affiliates,affiliates,1
+ACC002728,ACC005468,dev_a5a92d7150dd,ip_8508ee050077,399,96,United Kingdom,United Arab Emirates,community,community,1
+ACC002912,ACC004748,dev_7f796474a2f2,ip_2237d131f174,399,84,United States,India,affiliates,affiliates,1
+ACC004157,ACC004665,dev_321db0cb8c1e,ip_91e4f3e4b3c7,399,80,Philippines,Nigeria,paid_social,organic,1
+ACC004463,ACC004477,dev_514e4618d92d,ip_22a0a0902443,399,77,India,Nigeria,paid_social,community,1
+ACC000996,ACC002796,dev_0ed32b1f3326,ip_db83bd9c810d,399,77,Canada,United States,organic,direct,1
+ACC000777,ACC002796,dev_0ed32b1f3326,ip_db83bd9c810d,399,77,Poland,United States,paid_social,direct,1
+ACC001503,ACC006992,dev_2c2f261fa427,ip_04a75d7f86a3,399,70,United Kingdom,Brazil,affiliates,direct,1
+ACC003814,ACC004665,dev_321db0cb8c1e,ip_91e4f3e4b3c7,399,50,India,Nigeria,paid_social,organic,1
+ACC004214,ACC006654,dev_3e7794dfa107,ip_aaa44bd8f0c6,396,169,Germany,Nigeria,community,paid_social,1
+ACC002622,ACC007439,dev_b4b07d024e1a,ip_d5bac6d9ee3a,396,130,Brazil,India,paid_social,paid_social,1
+ACC007352,ACC008625,dev_b0a2d1175eb7,ip_b846ba84e1ce,396,130,Philippines,Canada,paid_social,influencers,1
+ACC004214,ACC008659,dev_3e7794dfa107,ip_aaa44bd8f0c6,396,130,Germany,Nigeria,community,community,1
+ACC002622,ACC007439,dev_b4b07d024e1a,ip_925f5825ef2f,396,72,Brazil,India,paid_social,paid_social,1
+ACC007352,ACC008625,dev_b0a2d1175eb7,ip_6d2ef13e38e6,396,60,Philippines,Canada,paid_social,influencers,1
+ACC004214,ACC008659,dev_3e7794dfa107,ip_44b574c472cd,396,60,Germany,Nigeria,community,community,1
+ACC004214,ACC006654,dev_3e7794dfa107,ip_44b574c472cd,396,45,Germany,Nigeria,community,paid_social,1
+ACC003541,ACC005698,dev_9884532890a0,ip_4cc3d014100a,391,182,Nigeria,United Arab Emirates,organic,direct,1
+ACC003541,ACC005698,dev_9884532890a0,ip_a1201765dfdd,391,36,Nigeria,United Arab Emirates,organic,direct,1
+ACC003625,ACC008829,dev_22e18a6574fb,ip_a3c1d9b800cb,384,160,Germany,India,influencers,direct,1
+ACC002723,ACC006915,dev_97960af85435,ip_50a9ee72fc1a,384,144,Brazil,United Kingdom,paid_social,affiliates,1
+ACC000671,ACC002809,dev_4a075c07ba8d,ip_86d89ce6bee3,384,143,United Kingdom,Poland,organic,paid_social,1
+ACC000902,ACC008972,dev_4a8949d2c704,ip_d2cd3a7c4d8d,384,119,India,Mexico,organic,affiliates,1
+ACC000902,ACC002231,dev_4a8949d2c704,ip_930d0f272af8,384,117,India,Canada,organic,influencers,1
+ACC000902,ACC005179,dev_4a8949d2c704,ip_930d0f272af8,384,108,India,India,organic,paid_social,0
+ACC000902,ACC005179,dev_4a8949d2c704,ip_d2cd3a7c4d8d,384,84,India,India,organic,paid_social,0
+ACC000902,ACC002231,dev_4a8949d2c704,ip_d2cd3a7c4d8d,384,77,India,Canada,organic,influencers,1
+ACC000902,ACC008972,dev_4a8949d2c704,ip_930d0f272af8,384,63,India,Mexico,organic,affiliates,1
+ACC002723,ACC006915,dev_97960af85435,ip_cb33fb14d673,384,56,Brazil,United Kingdom,paid_social,affiliates,1
+ACC000671,ACC002809,dev_4a075c07ba8d,ip_a5c31d605789,384,55,United Kingdom,Poland,organic,paid_social,1
+ACC003625,ACC008829,dev_22e18a6574fb,ip_be385944142e,384,48,Germany,India,influencers,direct,1
+ACC002001,ACC005745,dev_f5804b321903,ip_8c3b0563a994,380,156,Philippines,India,affiliates,affiliates,1
+ACC008541,ACC008997,dev_73a8c1cb6d8f,ip_7d84116fa74e,380,121,United Arab Emirates,Germany,direct,paid_social,1
+ACC001201,ACC005022,dev_0b53b0f81d85,ip_c987c0534eb5,380,110,India,Turkey,affiliates,paid_social,1
+ACC001201,ACC005022,dev_0b53b0f81d85,ip_a0c215921568,380,80,India,Turkey,affiliates,paid_social,1
+ACC008541,ACC008997,dev_73a8c1cb6d8f,ip_abf3dcc0e394,380,72,United Arab Emirates,Germany,direct,paid_social,1
+ACC002001,ACC005745,dev_f5804b321903,ip_92ab4aab5e4d,380,49,Philippines,India,affiliates,affiliates,1
+ACC004142,ACC004214,dev_3e7794dfa107,ip_aaa44bd8f0c6,378,143,Turkey,Germany,direct,community,1
+ACC001120,ACC005712,dev_252444927b16,ip_aeea81d80de4,378,130,Turkey,Brazil,affiliates,paid_social,1
+ACC005712,ACC006624,dev_252444927b16,ip_aeea81d80de4,378,117,Brazil,United Arab Emirates,paid_social,organic,1
+ACC002050,ACC004477,dev_514e4618d92d,ip_22a0a0902443,378,110,Brazil,Nigeria,organic,community,1
+ACC002050,ACC004477,dev_514e4618d92d,ip_750e02bd1c7c,378,80,Brazil,Nigeria,organic,community,1
+ACC005712,ACC006624,dev_252444927b16,ip_88a895eee718,378,72,Brazil,United Arab Emirates,paid_social,organic,1
+ACC001120,ACC005712,dev_252444927b16,ip_88a895eee718,378,64,Turkey,Brazil,affiliates,paid_social,1
+ACC004142,ACC004214,dev_3e7794dfa107,ip_44b574c472cd,378,50,Turkey,Germany,direct,community,1
+ACC005182,ACC007324,dev_821ce460c9f1,ip_1269d09482f3,374,154,United Arab Emirates,Mexico,affiliates,community,1
+ACC003927,ACC006324,dev_e56e76a33228,ip_716b735c587f,374,140,Nigeria,Poland,organic,organic,1
+ACC007439,ACC008794,dev_b4b07d024e1a,ip_d5bac6d9ee3a,374,91,India,Canada,paid_social,community,1
+ACC007439,ACC008794,dev_b4b07d024e1a,ip_925f5825ef2f,374,90,India,Canada,paid_social,community,1
+ACC003927,ACC006324,dev_e56e76a33228,ip_a709bcfa7350,374,56,Nigeria,Poland,organic,organic,1
+ACC005182,ACC007324,dev_821ce460c9f1,ip_e64d28c9613a,374,48,United Arab Emirates,Mexico,affiliates,community,1
+ACC001958,ACC004956,dev_bf08184e4625,ip_fa4926c90c3d,368,121,Nigeria,India,influencers,affiliates,1
+ACC002723,ACC008781,dev_97960af85435,ip_cb33fb14d673,368,98,Brazil,Brazil,paid_social,influencers,0
+ACC002723,ACC008781,dev_97960af85435,ip_50a9ee72fc1a,368,81,Brazil,Brazil,paid_social,influencers,0
+ACC001958,ACC004956,dev_bf08184e4625,ip_c3c0d9b41711,368,60,Nigeria,India,influencers,affiliates,1
+ACC000777,ACC000996,dev_0ed32b1f3326,ip_06229cd6255d,361,144,Poland,Canada,paid_social,organic,1
+ACC006483,ACC007076,dev_af4957f077db,ip_9dab51cb7a8e,361,100,Germany,Germany,influencers,affiliates,0
+ACC006483,ACC007076,dev_af4957f077db,ip_e8bf580182dd,361,81,Germany,Germany,influencers,affiliates,0
+ACC000777,ACC000996,dev_0ed32b1f3326,ip_db83bd9c810d,361,49,Poland,Canada,paid_social,organic,1
+ACC001201,ACC005196,dev_0b53b0f81d85,ip_c987c0534eb5,360,130,India,India,affiliates,community,0
+ACC000798,ACC005840,dev_e816f43559e6,ip_2a92e1d62cb4,360,104,United States,United States,organic,paid_social,0
+ACC004260,ACC005511,dev_c375667f39bf,ip_82ffefb0a91e,360,99,Germany,Germany,community,influencers,0
+ACC004260,ACC005511,dev_c375667f39bf,ip_e09a7727e149,360,77,Germany,Germany,community,influencers,0
+ACC000798,ACC005840,dev_e816f43559e6,ip_7508fc449832,360,77,United States,United States,organic,paid_social,0
+ACC001201,ACC005196,dev_0b53b0f81d85,ip_a0c215921568,360,50,India,India,affiliates,community,0
+ACC003886,ACC007733,dev_6c52e49db5ae,ip_cf3dface8361,357,180,United Kingdom,United States,community,paid_social,1
+ACC002755,ACC007733,dev_6c52e49db5ae,ip_cf3dface8361,357,132,Poland,United States,paid_social,paid_social,1
+ACC005578,ACC007324,dev_821ce460c9f1,ip_1269d09482f3,357,121,Nigeria,Mexico,organic,community,1
+ACC007047,ACC007733,dev_6c52e49db5ae,ip_cf3dface8361,357,120,Canada,United States,organic,paid_social,1
+ACC005218,ACC005698,dev_9884532890a0,ip_4cc3d014100a,357,117,South Africa,United Arab Emirates,community,direct,1
+ACC005578,ACC007324,dev_821ce460c9f1,ip_e64d28c9613a,357,60,Nigeria,Mexico,organic,community,1
+ACC007047,ACC007733,dev_6c52e49db5ae,ip_bf4691838c9b,357,55,Canada,United States,organic,paid_social,1
+ACC002755,ACC007733,dev_6c52e49db5ae,ip_bf4691838c9b,357,50,Poland,United States,paid_social,paid_social,1
+ACC005218,ACC005698,dev_9884532890a0,ip_a1201765dfdd,357,48,South Africa,United Arab Emirates,community,direct,1
+ACC003886,ACC007733,dev_6c52e49db5ae,ip_bf4691838c9b,357,30,United Kingdom,United States,community,paid_social,1
+ACC001533,ACC004956,dev_bf08184e4625,ip_fa4926c90c3d,352,121,Germany,India,organic,affiliates,1
+ACC001533,ACC004956,dev_bf08184e4625,ip_c3c0d9b41711,352,55,Germany,India,organic,affiliates,1
+ACC005113,ACC009065,dev_6e896b371e2d,ip_52557f96223a,345,126,India,United States,community,community,1
+ACC005113,ACC009065,dev_6e896b371e2d,ip_699e22b5cd42,345,54,India,United States,community,community,1
+ACC005022,ACC005196,dev_0b53b0f81d85,ip_c987c0534eb5,342,143,Turkey,India,paid_social,community,1
+ACC002050,ACC004463,dev_514e4618d92d,ip_750e02bd1c7c,342,96,Brazil,India,organic,paid_social,1
+ACC002050,ACC004463,dev_514e4618d92d,ip_22a0a0902443,342,70,Brazil,India,organic,paid_social,1
+ACC005022,ACC005196,dev_0b53b0f81d85,ip_a0c215921568,342,40,Turkey,India,paid_social,community,1
+ACC001006,ACC005698,dev_9884532890a0,ip_4cc3d014100a,340,143,Germany,United Arab Emirates,organic,direct,1
+ACC001006,ACC005698,dev_9884532890a0,ip_a1201765dfdd,340,36,Germany,United Arab Emirates,organic,direct,1
+ACC000530,ACC007707,dev_39d5880080c2,ip_dccc43cb84e2,336,144,United States,United States,organic,direct,0
+ACC000923,ACC004682,dev_2c2f261fa427,ip_c5a3ad095be1,336,104,Poland,Mexico,community,paid_social,1
+ACC004477,ACC008049,dev_514e4618d92d,ip_750e02bd1c7c,336,90,Nigeria,Germany,community,paid_social,1
+ACC004842,ACC008829,dev_22e18a6574fb,ip_be385944142e,336,90,Nigeria,India,influencers,direct,1
+ACC004477,ACC008049,dev_514e4618d92d,ip_22a0a0902443,336,77,Nigeria,Germany,community,paid_social,1
+ACC000923,ACC004682,dev_2c2f261fa427,ip_04a75d7f86a3,336,66,Poland,Mexico,community,paid_social,1
+ACC004842,ACC008829,dev_22e18a6574fb,ip_a3c1d9b800cb,336,60,Nigeria,India,influencers,direct,1
+ACC000530,ACC007707,dev_39d5880080c2,ip_f3ef941d5b24,336,35,United States,United States,organic,direct,0
+ACC004274,ACC008614,dev_02df8ab9a46a,ip_94df65add807,330,88,Germany,United States,direct,affiliates,1
+ACC003983,ACC004274,dev_02df8ab9a46a,ip_e6c4da138c99,330,84,Germany,Germany,organic,direct,0
+ACC003983,ACC004274,dev_02df8ab9a46a,ip_94df65add807,330,80,Germany,Germany,organic,direct,0
+ACC004274,ACC008614,dev_02df8ab9a46a,ip_e6c4da138c99,330,77,Germany,United States,direct,affiliates,1
+ACC006218,ACC008098,dev_6a61aa3b8dd2,ip_10a068ea6e7d,324,182,Germany,Germany,affiliates,organic,0
+ACC001120,ACC006624,dev_252444927b16,ip_aeea81d80de4,324,90,Turkey,United Arab Emirates,affiliates,organic,1
+ACC001120,ACC006624,dev_252444927b16,ip_88a895eee718,324,72,Turkey,United Arab Emirates,affiliates,organic,1
+ACC006218,ACC008098,dev_6a61aa3b8dd2,ip_aff786dbff30,324,20,Germany,Germany,affiliates,organic,0
+ACC004921,ACC006483,dev_af4957f077db,ip_9dab51cb7a8e,323,100,Canada,Germany,paid_social,influencers,1
+ACC004921,ACC007076,dev_af4957f077db,ip_9dab51cb7a8e,323,100,Canada,Germany,paid_social,affiliates,1
+ACC000590,ACC005280,dev_25a95e236be4,ip_f16210beee3f,323,84,Nigeria,Poland,organic,paid_social,1
+ACC000590,ACC005280,dev_25a95e236be4,ip_d8f336aa348d,323,70,Nigeria,Poland,organic,paid_social,1
+ACC004921,ACC006483,dev_af4957f077db,ip_e8bf580182dd,323,63,Canada,Germany,paid_social,influencers,1
+ACC004921,ACC007076,dev_af4957f077db,ip_e8bf580182dd,323,63,Canada,Germany,paid_social,affiliates,1
+ACC001958,ACC005389,dev_bf08184e4625,ip_c3c0d9b41711,322,120,Nigeria,United States,influencers,organic,1
+ACC001958,ACC005389,dev_bf08184e4625,ip_fa4926c90c3d,322,44,Nigeria,United States,influencers,organic,1
+ACC008343,ACC008541,dev_73a8c1cb6d8f,ip_abf3dcc0e394,320,81,Brazil,United Arab Emirates,organic,direct,1
+ACC003504,ACC004839,dev_fa244990db8b,ip_9a62eecbb1e2,320,77,India,Nigeria,direct,organic,1
+ACC008343,ACC008541,dev_73a8c1cb6d8f,ip_7d84116fa74e,320,77,Brazil,United Arab Emirates,organic,direct,1
+ACC003504,ACC004839,dev_fa244990db8b,ip_4de9aea9f229,320,65,India,Nigeria,direct,organic,1
+ACC006915,ACC008675,dev_97960af85435,ip_50a9ee72fc1a,312,144,United Kingdom,United Kingdom,affiliates,direct,0
+ACC001741,ACC008172,dev_fb4994be8bfb,ip_f06c1eecb008,312,99,South Africa,Brazil,organic,paid_social,1
+ACC008172,ACC008610,dev_fb4994be8bfb,ip_f06c1eecb008,312,99,Brazil,India,paid_social,organic,1
+ACC002108,ACC002124,dev_4c47d6c7aa09,ip_47cab25c9921,312,90,United Kingdom,Mexico,direct,affiliates,1
+ACC002108,ACC002124,dev_4c47d6c7aa09,ip_3967e5cbbffc,312,63,United Kingdom,Mexico,direct,affiliates,1
+ACC001741,ACC008172,dev_fb4994be8bfb,ip_be41882edf2a,312,52,South Africa,Brazil,organic,paid_social,1
+ACC008172,ACC008610,dev_fb4994be8bfb,ip_be41882edf2a,312,52,Brazil,India,paid_social,organic,1
+ACC006915,ACC008675,dev_97960af85435,ip_cb33fb14d673,312,32,United Kingdom,United Kingdom,affiliates,direct,0
+ACC001533,ACC005389,dev_bf08184e4625,ip_c3c0d9b41711,308,110,Germany,United States,organic,organic,1
+ACC002407,ACC003565,dev_a8a012902169,ip_9950885ae21f,308,96,South Africa,United States,paid_social,affiliates,1
+ACC003295,ACC006812,dev_59ac9e1d98f5,ip_aeadbc6634fc,308,84,India,India,organic,affiliates,0
+ACC003164,ACC003565,dev_a8a012902169,ip_9950885ae21f,308,80,Brazil,United States,community,affiliates,1
+ACC003164,ACC003565,dev_a8a012902169,ip_38c278103822,308,72,Brazil,United States,community,affiliates,1
+ACC003295,ACC006812,dev_59ac9e1d98f5,ip_b5c464f556ec,308,70,India,India,organic,affiliates,0
+ACC002407,ACC003565,dev_a8a012902169,ip_38c278103822,308,60,South Africa,United States,paid_social,affiliates,1
+ACC001533,ACC005389,dev_bf08184e4625,ip_fa4926c90c3d,308,44,Germany,United States,organic,organic,1
+ACC002038,ACC006218,dev_6a61aa3b8dd2,ip_10a068ea6e7d,306,98,Spain,Germany,direct,affiliates,1
+ACC002038,ACC008098,dev_6a61aa3b8dd2,ip_10a068ea6e7d,306,91,Spain,Germany,direct,organic,1
+ACC002622,ACC008794,dev_b4b07d024e1a,ip_925f5825ef2f,306,80,Brazil,Canada,paid_social,community,1
+ACC002622,ACC008794,dev_b4b07d024e1a,ip_d5bac6d9ee3a,306,70,Brazil,Canada,paid_social,community,1
+ACC002038,ACC008098,dev_6a61aa3b8dd2,ip_aff786dbff30,306,50,Spain,Germany,direct,organic,1
+ACC002038,ACC006218,dev_6a61aa3b8dd2,ip_aff786dbff30,306,40,Spain,Germany,direct,affiliates,1
+ACC004463,ACC008049,dev_514e4618d92d,ip_750e02bd1c7c,304,108,India,Germany,paid_social,paid_social,1
+ACC008343,ACC008997,dev_73a8c1cb6d8f,ip_7d84116fa74e,304,77,Brazil,Germany,organic,paid_social,1
+ACC008343,ACC008997,dev_73a8c1cb6d8f,ip_abf3dcc0e394,304,72,Brazil,Germany,organic,paid_social,1
+ACC004463,ACC008049,dev_514e4618d92d,ip_22a0a0902443,304,49,India,Germany,paid_social,paid_social,1
+ACC000118,ACC009065,dev_6e896b371e2d,ip_52557f96223a,300,117,Canada,United States,paid_social,community,1
+ACC000118,ACC009065,dev_6e896b371e2d,ip_699e22b5cd42,300,42,Canada,United States,paid_social,community,1
+ACC000294,ACC005523,dev_8e1061daa450,ip_635c52610335,299,117,Germany,Poland,influencers,paid_social,1
+ACC008675,ACC008781,dev_97960af85435,ip_50a9ee72fc1a,299,81,United Kingdom,Brazil,direct,influencers,1
+ACC000294,ACC000896,dev_8e1061daa450,ip_961b12033d9f,299,80,Germany,Germany,influencers,paid_social,0
+ACC000294,ACC000896,dev_8e1061daa450,ip_635c52610335,299,65,Germany,Germany,influencers,paid_social,0
+ACC008675,ACC008781,dev_97960af85435,ip_cb33fb14d673,299,56,United Kingdom,Brazil,direct,influencers,1
+ACC000294,ACC005523,dev_8e1061daa450,ip_961b12033d9f,299,40,Germany,Poland,influencers,paid_social,1
+ACC004682,ACC006992,dev_2c2f261fa427,ip_c5a3ad095be1,294,112,Mexico,Brazil,paid_social,direct,1
+ACC004682,ACC006992,dev_2c2f261fa427,ip_04a75d7f86a3,294,42,Mexico,Brazil,paid_social,direct,1
+ACC002291,ACC006218,dev_6a61aa3b8dd2,ip_10a068ea6e7d,288,140,United States,Germany,community,affiliates,1
+ACC002291,ACC008098,dev_6a61aa3b8dd2,ip_10a068ea6e7d,288,130,United States,Germany,community,organic,1
+ACC000828,ACC003069,dev_70c858104c62,ip_1b8ce7f8f2c9,288,90,Poland,Germany,organic,organic,1
+ACC000260,ACC005147,dev_cfb506f1680f,ip_3936ccf83120,288,72,Brazil,United States,paid_social,organic,1
+ACC002050,ACC008049,dev_514e4618d92d,ip_750e02bd1c7c,288,72,Brazil,Germany,organic,paid_social,1
+ACC000260,ACC005147,dev_cfb506f1680f,ip_29536f333116,288,70,Brazil,United States,paid_social,organic,1
+ACC002050,ACC008049,dev_514e4618d92d,ip_22a0a0902443,288,70,Brazil,Germany,organic,paid_social,1
+ACC000828,ACC003069,dev_70c858104c62,ip_c33e08cedf24,288,54,Poland,Germany,organic,organic,1
+ACC002291,ACC008098,dev_6a61aa3b8dd2,ip_aff786dbff30,288,30,United States,Germany,community,organic,1
+ACC002291,ACC006218,dev_6a61aa3b8dd2,ip_aff786dbff30,288,24,United States,Germany,community,affiliates,1
+ACC000552,ACC002407,dev_a8a012902169,ip_9950885ae21f,286,84,United States,South Africa,affiliates,paid_social,1
+ACC000552,ACC003164,dev_a8a012902169,ip_38c278103822,286,72,United States,Brazil,affiliates,community,1
+ACC000552,ACC003164,dev_a8a012902169,ip_9950885ae21f,286,70,United States,Brazil,affiliates,community,1
+ACC000552,ACC002407,dev_a8a012902169,ip_38c278103822,286,60,United States,South Africa,affiliates,paid_social,1
+ACC004839,ACC005640,dev_fa244990db8b,ip_4de9aea9f229,280,104,Nigeria,United States,organic,paid_social,1
+ACC002397,ACC003308,dev_9650c1f8d5ee,ip_6a74e81e4121,280,90,Germany,United States,influencers,direct,1
+ACC002397,ACC003308,dev_9650c1f8d5ee,ip_15942932c36b,280,50,Germany,United States,influencers,direct,1
+ACC004839,ACC005640,dev_fa244990db8b,ip_9a62eecbb1e2,280,42,Nigeria,United States,organic,paid_social,1
+ACC007271,ACC009160,dev_2fd35f6893f3,ip_7547004b0466,276,90,Canada,United States,influencers,paid_social,1
+ACC007271,ACC009160,dev_2fd35f6893f3,ip_7605cabf9e09,276,48,Canada,United States,influencers,paid_social,1
+ACC001579,ACC007707,dev_39d5880080c2,ip_dccc43cb84e2,273,96,Germany,United States,affiliates,direct,1
+ACC001579,ACC007707,dev_39d5880080c2,ip_f3ef941d5b24,273,35,Germany,United States,affiliates,direct,1
+ACC000671,ACC007427,dev_4a075c07ba8d,ip_86d89ce6bee3,272,99,United Kingdom,Mexico,organic,organic,1
+ACC002038,ACC002291,dev_6a61aa3b8dd2,ip_10a068ea6e7d,272,70,Spain,United States,direct,community,1
+ACC002038,ACC002291,dev_6a61aa3b8dd2,ip_aff786dbff30,272,60,Spain,United States,direct,community,1
+ACC000671,ACC007427,dev_4a075c07ba8d,ip_a5c31d605789,272,40,United Kingdom,Mexico,organic,organic,1
+ACC006603,ACC007627,dev_930cf7860e91,ip_195369fe6905,266,91,Spain,Canada,paid_social,influencers,1
+ACC002047,ACC005280,dev_25a95e236be4,ip_f16210beee3f,266,84,Poland,Poland,organic,paid_social,0
+ACC001503,ACC004682,dev_2c2f261fa427,ip_c5a3ad095be1,266,72,United Kingdom,Mexico,affiliates,paid_social,1
+ACC001503,ACC004682,dev_2c2f261fa427,ip_04a75d7f86a3,266,60,United Kingdom,Mexico,affiliates,paid_social,1
+ACC002047,ACC005280,dev_25a95e236be4,ip_d8f336aa348d,266,49,Poland,Poland,organic,paid_social,0
+ACC006603,ACC007627,dev_930cf7860e91,ip_ebfa29849674,266,42,Spain,Canada,paid_social,influencers,1
+ACC001337,ACC006324,dev_e56e76a33228,ip_716b735c587f,264,112,Poland,Poland,organic,organic,0
+ACC000828,ACC008535,dev_70c858104c62,ip_1b8ce7f8f2c9,264,105,Poland,Turkey,organic,paid_social,1
+ACC002809,ACC005505,dev_4a075c07ba8d,ip_86d89ce6bee3,264,91,Poland,Spain,paid_social,community,1
+ACC002809,ACC005505,dev_4a075c07ba8d,ip_a5c31d605789,264,44,Poland,Spain,paid_social,community,1
+ACC000828,ACC008535,dev_70c858104c62,ip_c33e08cedf24,264,36,Poland,Turkey,organic,paid_social,1
+ACC001337,ACC006324,dev_e56e76a33228,ip_a709bcfa7350,264,32,Poland,Poland,organic,organic,0
+ACC001201,ACC001807,dev_0b53b0f81d85,ip_c987c0534eb5,260,80,India,United Arab Emirates,affiliates,influencers,1
+ACC001201,ACC001807,dev_0b53b0f81d85,ip_a0c215921568,260,50,India,United Arab Emirates,affiliates,influencers,1
+ACC001393,ACC005840,dev_e816f43559e6,ip_7508fc449832,255,77,India,United States,direct,paid_social,1
+ACC001393,ACC005840,dev_e816f43559e6,ip_2a92e1d62cb4,255,48,India,United States,direct,paid_social,1
+ACC003220,ACC007271,dev_2fd35f6893f3,ip_7605cabf9e09,253,64,United States,Canada,direct,influencers,1
+ACC003220,ACC007271,dev_2fd35f6893f3,ip_7547004b0466,253,45,United States,Canada,direct,influencers,1
+ACC005147,ACC005644,dev_cfb506f1680f,ip_3936ccf83120,252,64,United States,India,organic,organic,1
+ACC005147,ACC005644,dev_cfb506f1680f,ip_29536f333116,252,60,United States,India,organic,organic,1
+ACC003592,ACC007627,dev_930cf7860e91,ip_195369fe6905,247,143,Mexico,Canada,organic,influencers,1
+ACC001807,ACC005022,dev_0b53b0f81d85,ip_c987c0534eb5,247,88,United Arab Emirates,Turkey,influencers,paid_social,1
+ACC006764,ACC007221,dev_895ec8af7231,ip_41fd0905e304,247,77,United States,Spain,organic,community,1
+ACC006764,ACC007221,dev_895ec8af7231,ip_79c10ea53944,247,48,United States,Spain,organic,community,1
+ACC001807,ACC005022,dev_0b53b0f81d85,ip_a0c215921568,247,40,United Arab Emirates,Turkey,influencers,paid_social,1
+ACC003592,ACC007627,dev_930cf7860e91,ip_ebfa29849674,247,12,Mexico,Canada,organic,influencers,1
+ACC003696,ACC006812,dev_59ac9e1d98f5,ip_aeadbc6634fc,242,96,India,India,community,affiliates,0
+ACC003696,ACC006812,dev_59ac9e1d98f5,ip_b5c464f556ec,242,30,India,India,community,affiliates,0
+ACC004260,ACC006515,dev_c375667f39bf,ip_e09a7727e149,240,66,Germany,Mexico,community,direct,1
+ACC004260,ACC006515,dev_c375667f39bf,ip_82ffefb0a91e,240,54,Germany,Mexico,community,direct,1
+ACC000590,ACC002047,dev_25a95e236be4,ip_d8f336aa348d,238,70,Nigeria,Poland,organic,organic,1
+ACC000590,ACC002047,dev_25a95e236be4,ip_f16210beee3f,238,49,Nigeria,Poland,organic,organic,1
+ACC001807,ACC005196,dev_0b53b0f81d85,ip_c987c0534eb5,234,104,United Arab Emirates,India,influencers,community,1
+ACC002108,ACC007027,dev_4c47d6c7aa09,ip_47cab25c9921,234,78,United Kingdom,Poland,direct,affiliates,1
+ACC002715,ACC008121,dev_0a2e03882c70,ip_110c47553d06,234,63,India,Canada,affiliates,affiliates,1
+ACC002715,ACC008121,dev_0a2e03882c70,ip_6095d707eef6,234,54,India,Canada,affiliates,affiliates,1
+ACC002108,ACC007027,dev_4c47d6c7aa09,ip_3967e5cbbffc,234,35,United Kingdom,Poland,direct,affiliates,1
+ACC001807,ACC005196,dev_0b53b0f81d85,ip_a0c215921568,234,25,United Arab Emirates,India,influencers,community,1
+ACC003814,ACC008564,dev_321db0cb8c1e,ip_405595780f2c,231,112,India,Spain,paid_social,community,1
+ACC004157,ACC008564,dev_321db0cb8c1e,ip_405595780f2c,231,91,Philippines,Spain,paid_social,community,1
+ACC004157,ACC008564,dev_321db0cb8c1e,ip_91e4f3e4b3c7,231,32,Philippines,Spain,paid_social,community,1
+ACC003814,ACC008564,dev_321db0cb8c1e,ip_91e4f3e4b3c7,231,20,India,Spain,paid_social,community,1
+ACC000260,ACC005644,dev_cfb506f1680f,ip_3936ccf83120,224,72,Brazil,India,paid_social,organic,1
+ACC003504,ACC005640,dev_fa244990db8b,ip_9a62eecbb1e2,224,66,India,United States,direct,paid_social,1
+ACC004956,ACC005389,dev_bf08184e4625,ip_c3c0d9b41711,224,50,India,United States,affiliates,organic,1
+ACC004956,ACC005389,dev_bf08184e4625,ip_fa4926c90c3d,224,44,India,United States,affiliates,organic,1
+ACC000260,ACC005644,dev_cfb506f1680f,ip_29536f333116,224,42,Brazil,India,paid_social,organic,1
+ACC003504,ACC005640,dev_fa244990db8b,ip_4de9aea9f229,224,40,India,United States,direct,paid_social,1
+ACC001684,ACC008172,dev_fb4994be8bfb,ip_f06c1eecb008,221,99,United Arab Emirates,Brazil,influencers,paid_social,1
+ACC001684,ACC008172,dev_fb4994be8bfb,ip_be41882edf2a,221,24,United Arab Emirates,Brazil,influencers,paid_social,1
+ACC000321,ACC004839,dev_fa244990db8b,ip_4de9aea9f229,220,52,United Kingdom,Nigeria,organic,organic,1
+ACC000321,ACC004839,dev_fa244990db8b,ip_9a62eecbb1e2,220,49,United Kingdom,Nigeria,organic,organic,1
+ACC007166,ACC008529,dev_e035bfd64b60,ip_bb786d9b4b7f,216,80,United Kingdom,Poland,direct,organic,1
+ACC002715,ACC006656,dev_0a2e03882c70,ip_110c47553d06,216,72,India,United States,affiliates,organic,1
+ACC005511,ACC006515,dev_c375667f39bf,ip_82ffefb0a91e,216,66,Germany,Mexico,influencers,direct,1
+ACC005511,ACC006515,dev_c375667f39bf,ip_e09a7727e149,216,42,Germany,Mexico,influencers,direct,1
+ACC002715,ACC006656,dev_0a2e03882c70,ip_6095d707eef6,216,36,India,United States,affiliates,organic,1
+ACC007166,ACC008529,dev_e035bfd64b60,ip_b98b5e20add9,216,32,United Kingdom,Poland,direct,organic,1
+ACC001144,ACC006764,dev_895ec8af7231,ip_41fd0905e304,209,88,Poland,United States,organic,organic,1
+ACC004665,ACC008564,dev_321db0cb8c1e,ip_405595780f2c,209,63,Nigeria,Spain,organic,community,1
+ACC004665,ACC008564,dev_321db0cb8c1e,ip_91e4f3e4b3c7,209,40,Nigeria,Spain,organic,community,1
+ACC001144,ACC006764,dev_895ec8af7231,ip_79c10ea53944,209,24,Poland,United States,organic,organic,1
+ACC002723,ACC008675,dev_97960af85435,ip_50a9ee72fc1a,208,81,Brazil,United Kingdom,paid_social,direct,1
+ACC001872,ACC006343,dev_b53d26144e26,ip_f63f4cfd41c5,208,56,Spain,Brazil,affiliates,influencers,1
+ACC004765,ACC006343,dev_b53d26144e26,ip_0e186a4deb4a,208,54,United States,Brazil,influencers,influencers,1
+ACC000530,ACC001579,dev_39d5880080c2,ip_dccc43cb84e2,208,54,United States,Germany,organic,affiliates,1
+ACC004765,ACC006343,dev_b53d26144e26,ip_f63f4cfd41c5,208,49,United States,Brazil,influencers,influencers,1
+ACC000530,ACC001579,dev_39d5880080c2,ip_f3ef941d5b24,208,49,United States,Germany,organic,affiliates,1
+ACC001872,ACC006343,dev_b53d26144e26,ip_0e186a4deb4a,208,45,Spain,Brazil,affiliates,influencers,1
+ACC002723,ACC008675,dev_97960af85435,ip_cb33fb14d673,208,28,Brazil,United Kingdom,paid_social,direct,1
+ACC001337,ACC003927,dev_e56e76a33228,ip_716b735c587f,204,80,Poland,Nigeria,organic,organic,1
+ACC001337,ACC003927,dev_e56e76a33228,ip_a709bcfa7350,204,28,Poland,Nigeria,organic,organic,1
+ACC004132,ACC007166,dev_e035bfd64b60,ip_bb786d9b4b7f,198,50,India,United Kingdom,direct,direct,1
+ACC004132,ACC007166,dev_e035bfd64b60,ip_b98b5e20add9,198,48,India,United Kingdom,direct,direct,1
+ACC000148,ACC007588,dev_073c1a71bd01,,195,0,Nigeria,Nigeria,direct,paid_social,0
+ACC005505,ACC007427,dev_4a075c07ba8d,ip_86d89ce6bee3,187,63,Spain,Mexico,community,organic,1
+ACC005505,ACC007427,dev_4a075c07ba8d,ip_a5c31d605789,187,32,Spain,Mexico,community,organic,1
+ACC003592,ACC006603,dev_930cf7860e91,ip_195369fe6905,182,77,Mexico,Spain,organic,paid_social,1
+ACC004290,ACC006704,dev_1806d7b254b0,ip_145f13116279,182,63,Brazil,United Arab Emirates,affiliates,community,1
+ACC000552,ACC003565,dev_a8a012902169,ip_9950885ae21f,182,56,United States,United States,affiliates,affiliates,0
+ACC000028,ACC005545,dev_7c9d011932d3,ip_e5a091eb3b50,182,54,India,Canada,paid_social,community,1
+ACC000552,ACC003565,dev_a8a012902169,ip_38c278103822,182,36,United States,United States,affiliates,affiliates,0
+ACC000028,ACC005545,dev_7c9d011932d3,ip_cc6c07e4d477,182,32,India,Canada,paid_social,community,1
+ACC004290,ACC006704,dev_1806d7b254b0,ip_68e25d04428e,182,30,Brazil,United Arab Emirates,affiliates,community,1
+ACC003592,ACC006603,dev_930cf7860e91,ip_ebfa29849674,182,14,Mexico,Spain,organic,paid_social,1
+ACC000814,ACC006726,dev_18cac2ee839f,,182,0,South Africa,South Africa,community,affiliates,0
+ACC000671,ACC005505,dev_4a075c07ba8d,ip_86d89ce6bee3,176,77,United Kingdom,Spain,organic,community,1
+ACC000321,ACC003504,dev_fa244990db8b,ip_9a62eecbb1e2,176,77,United Kingdom,India,organic,direct,1
+ACC000671,ACC005505,dev_4a075c07ba8d,ip_a5c31d605789,176,20,United Kingdom,Spain,organic,community,1
+ACC000321,ACC003504,dev_fa244990db8b,ip_4de9aea9f229,176,20,United Kingdom,India,organic,direct,1
+ACC001872,ACC004765,dev_b53d26144e26,ip_f63f4cfd41c5,169,56,Spain,United States,affiliates,influencers,1
+ACC000896,ACC005523,dev_8e1061daa450,ip_635c52610335,169,45,Germany,Poland,paid_social,paid_social,1
+ACC000896,ACC005523,dev_8e1061daa450,ip_961b12033d9f,169,32,Germany,Poland,paid_social,paid_social,1
+ACC001872,ACC004765,dev_b53d26144e26,ip_0e186a4deb4a,169,30,Spain,United States,affiliates,influencers,1
+ACC000814,ACC006655,dev_18cac2ee839f,,168,0,South Africa,South Africa,community,organic,0
+ACC006656,ACC008121,dev_0a2e03882c70,ip_110c47553d06,156,56,United States,Canada,organic,affiliates,1
+ACC006656,ACC008121,dev_0a2e03882c70,ip_6095d707eef6,156,24,United States,Canada,organic,affiliates,1
+ACC006655,ACC006726,dev_18cac2ee839f,,156,0,South Africa,South Africa,organic,affiliates,0
+ACC003295,ACC003696,dev_59ac9e1d98f5,ip_aeadbc6634fc,154,56,India,India,organic,community,0
+ACC006704,ACC006922,dev_1806d7b254b0,ip_145f13116279,154,54,United Arab Emirates,Germany,community,direct,1
+ACC000028,ACC002933,dev_7c9d011932d3,ip_cc6c07e4d477,154,48,India,Spain,paid_social,community,1
+ACC000321,ACC005640,dev_fa244990db8b,ip_9a62eecbb1e2,154,42,United Kingdom,United States,organic,paid_social,1
+ACC000321,ACC005640,dev_fa244990db8b,ip_4de9aea9f229,154,32,United Kingdom,United States,organic,paid_social,1
+ACC000028,ACC002933,dev_7c9d011932d3,ip_e5a091eb3b50,154,30,India,Spain,paid_social,community,1
+ACC006704,ACC006922,dev_1806d7b254b0,ip_68e25d04428e,154,25,United Arab Emirates,Germany,community,direct,1
+ACC003295,ACC003696,dev_59ac9e1d98f5,ip_b5c464f556ec,154,21,India,India,organic,community,0
+ACC000319,ACC001750,dev_d71c08f27bb8,,154,0,United Arab Emirates,United Arab Emirates,organic,direct,0
+ACC001554,ACC002416,dev_e600c357566a,,150,0,Spain,Spain,organic,affiliates,0
+ACC001144,ACC007221,dev_895ec8af7231,ip_41fd0905e304,143,56,Poland,Spain,organic,community,1
+ACC002933,ACC005545,dev_7c9d011932d3,ip_e5a091eb3b50,143,45,Spain,Canada,community,community,1
+ACC004290,ACC006922,dev_1806d7b254b0,ip_145f13116279,143,42,Brazil,Germany,affiliates,direct,1
+ACC004290,ACC006922,dev_1806d7b254b0,ip_68e25d04428e,143,30,Brazil,Germany,affiliates,direct,1
+ACC002933,ACC005545,dev_7c9d011932d3,ip_cc6c07e4d477,143,24,Spain,Canada,community,community,1
+ACC001144,ACC007221,dev_895ec8af7231,ip_79c10ea53944,143,18,Poland,Spain,organic,community,1
+ACC000486,ACC004228,dev_07cb96194037,,140,0,India,India,organic,organic,0
+ACC003220,ACC009160,dev_2fd35f6893f3,ip_7605cabf9e09,132,48,United States,United States,direct,paid_social,0
+ACC003069,ACC008535,dev_70c858104c62,ip_1b8ce7f8f2c9,132,42,Germany,Turkey,organic,paid_social,1
+ACC004132,ACC008529,dev_e035bfd64b60,ip_bb786d9b4b7f,132,40,India,Poland,direct,organic,1
+ACC003069,ACC008535,dev_70c858104c62,ip_c33e08cedf24,132,24,Germany,Turkey,organic,paid_social,1
+ACC004132,ACC008529,dev_e035bfd64b60,ip_b98b5e20add9,132,24,India,Poland,direct,organic,1
+ACC003220,ACC009160,dev_2fd35f6893f3,ip_7547004b0466,132,18,United States,United States,direct,paid_social,0
+ACC004255,ACC007067,dev_e79b00f354e0,,130,0,Turkey,Turkey,direct,organic,0
+ACC001722,ACC002735,dev_f6d52936b3a0,,121,0,Mexico,Mexico,community,organic,0
+ACC004826,ACC006705,dev_585550d98c10,,112,0,Brazil,Brazil,affiliates,influencers,0
+ACC001255,ACC002928,dev_419febf03f75,,110,0,Germany,Germany,community,organic,0
+ACC000148,ACC006760,dev_073c1a71bd01,,105,0,Nigeria,Nigeria,direct,community,0
+ACC007420,ACC008237,dev_0d6cd034e0e1,,105,0,United Kingdom,United Kingdom,organic,organic,0
+ACC003611,ACC004957,dev_2f5d3b090cc8,,104,0,Turkey,Turkey,organic,organic,0
+ACC004255,ACC008889,dev_e79b00f354e0,,104,0,Turkey,Turkey,direct,organic,0
+ACC001053,ACC003691,dev_e99c858efc02,,104,0,Germany,Germany,affiliates,community,0
+ACC006760,ACC007588,dev_073c1a71bd01,,91,0,Nigeria,Nigeria,community,paid_social,0
+ACC000573,ACC004601,dev_0e6296012de5,,84,0,Germany,Germany,organic,paid_social,0
+ACC004601,ACC006548,dev_0e6296012de5,,84,0,Germany,Germany,paid_social,paid_social,0
+ACC005986,ACC008853,dev_6632aba90f70,,81,0,Brazil,Brazil,community,paid_social,0
+ACC001708,ACC006309,dev_ec31c1b705fd,,80,0,Nigeria,Nigeria,paid_social,organic,0
+ACC007067,ACC008889,dev_e79b00f354e0,,80,0,Turkey,Turkey,organic,organic,0
+ACC004957,ACC007216,dev_2f5d3b090cc8,,78,0,Turkey,Turkey,organic,direct,0
+ACC000241,ACC004308,dev_d8662e789bca,,70,0,Nigeria,Nigeria,direct,community,0
+ACC001263,ACC007544,dev_c25dff6fa4ec,,70,0,India,India,affiliates,paid_social,0
+ACC002660,ACC005372,dev_e101f9fcf1a3,,63,0,Canada,Canada,organic,organic,0
+ACC000339,ACC001054,dev_99be64f6de1f,,60,0,India,India,affiliates,affiliates,0
+ACC007729,ACC009171,dev_dfb1481ce1ee,,55,0,Germany,Germany,organic,organic,0
+ACC000342,ACC004583,dev_85d2f02a209e,,54,0,Brazil,Brazil,community,paid_social,0
+ACC000893,ACC005372,dev_e101f9fcf1a3,,54,0,Canada,Canada,influencers,organic,0
+ACC000241,ACC008680,dev_d8662e789bca,,50,0,Nigeria,Nigeria,direct,organic,0
+ACC003611,ACC007216,dev_2f5d3b090cc8,,48,0,Turkey,Turkey,organic,direct,0
+ACC000342,ACC002378,dev_85d2f02a209e,,45,0,Brazil,Brazil,community,community,0
+ACC002540,ACC005029,dev_bd58782c443f,,42,0,Turkey,Turkey,affiliates,affiliates,0
+ACC000893,ACC002660,dev_e101f9fcf1a3,,42,0,Canada,Canada,influencers,organic,0
+ACC000573,ACC006548,dev_0e6296012de5,,36,0,Germany,Germany,organic,paid_social,0
+ACC004308,ACC008680,dev_d8662e789bca,,35,0,Nigeria,Nigeria,community,organic,0
+ACC002378,ACC004583,dev_85d2f02a209e,,30,0,Brazil,Brazil,community,paid_social,0
+ACC007151,ACC008119,,ip_9422d38bd05a,0,210,Philippines,Philippines,paid_social,affiliates,0
+ACC006492,ACC008930,,ip_440691dd4841,0,196,Brazil,Brazil,community,organic,0
+ACC006492,ACC007756,,ip_440691dd4841,0,182,Brazil,Brazil,community,paid_social,0
+ACC007756,ACC008930,,ip_440691dd4841,0,182,Brazil,Brazil,paid_social,organic,0
+ACC000375,ACC000863,,ip_d611409e71f2,0,182,Brazil,Brazil,paid_social,paid_social,0
+ACC002961,ACC003575,,ip_a4a1ac8985ba,0,182,United States,United States,influencers,paid_social,0
+ACC003740,ACC004572,,ip_bc3b5fee3cdc,0,180,Brazil,Brazil,direct,community,0
+ACC004695,ACC008040,,ip_bba63186f274,0,169,Spain,Spain,paid_social,affiliates,0
+ACC003734,ACC005388,,ip_be922d4d736b,0,165,Mexico,Mexico,paid_social,affiliates,0
+ACC000177,ACC003740,,ip_bc3b5fee3cdc,0,150,Brazil,Brazil,organic,direct,0
+ACC000964,ACC004892,,ip_9545ac111602,0,135,Nigeria,Nigeria,organic,affiliates,0
+ACC006138,ACC009159,,ip_3a4fecd6bc24,0,132,India,India,direct,direct,0
+ACC003207,ACC003954,,ip_40e25b089d13,0,132,United Arab Emirates,United Arab Emirates,organic,paid_social,0
+ACC000375,ACC001354,,ip_d611409e71f2,0,126,Brazil,Brazil,paid_social,direct,0
+ACC001014,ACC006138,,ip_3a4fecd6bc24,0,120,India,India,paid_social,direct,0
+ACC000177,ACC004572,,ip_bc3b5fee3cdc,0,120,Brazil,Brazil,organic,community,0
+ACC000863,ACC001354,,ip_d611409e71f2,0,117,Brazil,Brazil,paid_social,direct,0
+ACC000939,ACC007142,,ip_cfd2b8c287e4,0,112,Nigeria,Nigeria,influencers,paid_social,0
+ACC005469,ACC006310,,ip_af019d2f6e26,0,112,Mexico,Mexico,paid_social,organic,0
+ACC001014,ACC009159,,ip_3a4fecd6bc24,0,110,India,India,paid_social,direct,0
+ACC000787,ACC004876,,ip_d9d3685170bc,0,105,Philippines,Philippines,organic,paid_social,0
+ACC000745,ACC008119,,ip_9422d38bd05a,0,105,Philippines,Philippines,direct,affiliates,0
+ACC002326,ACC004695,,ip_bba63186f274,0,104,Spain,Spain,organic,paid_social,0
+ACC002326,ACC008040,,ip_bba63186f274,0,104,Spain,Spain,organic,affiliates,0
+ACC001218,ACC003663,,ip_27b0e6fef5d9,0,99,Philippines,Philippines,affiliates,direct,0
+ACC000745,ACC007151,,ip_9422d38bd05a,0,98,Philippines,Philippines,direct,paid_social,0
+ACC006905,ACC007718,,ip_7e1b8a887d26,0,88,South Africa,South Africa,organic,affiliates,0
+ACC001957,ACC008212,,ip_c0ed88f7a3be,0,80,India,India,paid_social,community,0
+ACC005457,ACC007462,,ip_b83779d37eda,0,78,Philippines,Philippines,paid_social,influencers,0
+ACC005199,ACC007878,,ip_6edbc78f494e,0,78,Brazil,Brazil,influencers,paid_social,0
+ACC004812,ACC006205,,ip_af61fc5a0579,0,77,United Arab Emirates,United Arab Emirates,influencers,affiliates,0
+ACC004046,ACC006701,,ip_702a4ad3f09e,0,77,United States,United States,influencers,paid_social,0
+ACC003397,ACC003892,,ip_f0bc057cc2e3,0,77,Spain,Spain,affiliates,affiliates,0
+ACC003549,ACC005388,,ip_be922d4d736b,0,75,Mexico,Mexico,influencers,affiliates,0
+ACC004876,ACC007057,,ip_d9d3685170bc,0,75,Philippines,Philippines,paid_social,organic,0
+ACC008233,ACC008965,,ip_4799d5d9d9cb,0,75,Canada,Canada,community,organic,0
+ACC001472,ACC006449,,ip_73978e980107,0,70,Canada,Canada,organic,organic,0
+ACC006770,ACC008326,,ip_82f7b1a213e8,0,70,Mexico,Mexico,community,paid_social,0
+ACC006205,ACC007423,,ip_af61fc5a0579,0,66,United Arab Emirates,United Arab Emirates,affiliates,organic,0
+ACC003121,ACC004381,,ip_d8fb3cc8630c,0,64,United States,United States,direct,affiliates,0
+ACC001254,ACC003849,,ip_a551a1407719,0,63,Germany,Germany,organic,paid_social,0
+ACC004496,ACC005566,,ip_f82c9b4e7eb8,0,56,Turkey,Turkey,organic,organic,0
+ACC003549,ACC003734,,ip_be922d4d736b,0,55,Mexico,Mexico,influencers,paid_social,0
+ACC003360,ACC005017,,ip_fb2b8b36415c,0,54,Spain,Spain,community,organic,0
+ACC001972,ACC008170,,ip_fb8eb541c58a,0,54,United Arab Emirates,United Arab Emirates,influencers,affiliates,0
+ACC002979,ACC004623,,ip_74fef31e765c,0,49,United Kingdom,United Kingdom,influencers,community,0
+ACC004080,ACC004446,,ip_162b1d39ac2a,0,49,Philippines,Philippines,influencers,paid_social,0
+ACC000190,ACC002179,,ip_601efdf6676e,0,49,United States,United States,organic,paid_social,0
+ACC004381,ACC004516,,ip_d8fb3cc8630c,0,48,United States,United States,affiliates,community,0
+ACC003121,ACC004516,,ip_d8fb3cc8630c,0,48,United States,United States,direct,community,0
+ACC002179,ACC006387,,ip_601efdf6676e,0,42,United States,United States,paid_social,direct,0
+ACC000190,ACC006387,,ip_601efdf6676e,0,42,United States,United States,organic,direct,0
+ACC004812,ACC007423,,ip_af61fc5a0579,0,42,United Arab Emirates,United Arab Emirates,influencers,organic,0
+ACC001402,ACC003729,,ip_cde87a312cd9,0,42,South Africa,South Africa,paid_social,organic,0
+ACC003729,ACC006855,,ip_cde87a312cd9,0,35,South Africa,South Africa,organic,affiliates,0
+ACC000787,ACC007057,,ip_d9d3685170bc,0,35,Philippines,Philippines,organic,organic,0
+ACC001402,ACC006855,,ip_cde87a312cd9,0,30,South Africa,South Africa,paid_social,affiliates,0
